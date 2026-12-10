@@ -1,7 +1,7 @@
 {
  "corte": "2026-10-30",
  "vigencia": 2026,
- "generado": "2026-11-26T22:31:49",
+ "generado": "2026-12-10T14:00:12",
  "secretarias": [
   {
    "carpeta": "secretaria-desarrollo-agropecuario",
@@ -18,7 +18,7 @@
     "pdf": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Desarrollo_Agropecuario_2026.pdf",
      "kb": 298,
-     "huella": "97ee9df9"
+     "huella": "a348cb3e"
     }
    }
   },
@@ -37,7 +37,7 @@
     "pdf": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Desarrollo_Institucional_2026.pdf",
      "kb": 115,
-     "huella": "ae097907"
+     "huella": "1e139eed"
     }
    }
   },
@@ -45,18 +45,18 @@
    "carpeta": "secretaria-desarrollo-social",
    "nombre": "Secretaría de Desarrollo Social",
    "corto": "Desarrollo Social",
-   "indicador": 90.2,
+   "indicador": 98.0,
    "metas": 42,
    "archivos": {
     "docx": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Desarrollo_Social_2026.docx",
      "kb": 109,
-     "huella": "d3053235"
+     "huella": "031e3c4e"
     },
     "pdf": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Desarrollo_Social_2026.pdf",
-     "kb": 306,
-     "huella": "1e49166d"
+     "kb": 313,
+     "huella": "6180fa2e"
     }
    }
   },
@@ -75,7 +75,7 @@
     "pdf": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Educacion_y_Cultura_2026.pdf",
      "kb": 340,
-     "huella": "749a97d0"
+     "huella": "1a1cd670"
     }
    }
   },
@@ -94,7 +94,7 @@
     "pdf": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Secretaria_General_2026.pdf",
      "kb": 194,
-     "huella": "dc39cd97"
+     "huella": "c8c0fb41"
     }
    }
   },
@@ -102,18 +102,18 @@
    "carpeta": "secretaria-gobierno",
    "nombre": "Secretaría de Gobierno",
    "corto": "Gobierno",
-   "indicador": 85.8,
+   "indicador": 87.6,
    "metas": 32,
    "archivos": {
     "docx": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Gobierno_2026.docx",
-     "kb": 92,
-     "huella": "aeeb6fc3"
+     "kb": 93,
+     "huella": "a344982f"
     },
     "pdf": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Gobierno_2026.pdf",
-     "kb": 272,
-     "huella": "33ed9a20"
+     "kb": 280,
+     "huella": "3885b366"
     }
    }
   },
@@ -132,7 +132,7 @@
     "pdf": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Hacienda_2026.pdf",
      "kb": 114,
-     "huella": "b549193c"
+     "huella": "591cf4e7"
     }
    }
   },
@@ -151,7 +151,7 @@
     "pdf": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Obras_Publicas_2026.pdf",
      "kb": 226,
-     "huella": "058014e0"
+     "huella": "2179def1"
     }
    }
   },
@@ -159,18 +159,18 @@
    "carpeta": "secretaria-planeacion-servicios-publicos",
    "nombre": "Secretaría de Planeación y Servicios Públicos",
    "corto": "Planeación y Servicios Públicos",
-   "indicador": 73.2,
+   "indicador": 75.6,
    "metas": 33,
    "archivos": {
     "docx": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Planeacion_y_Servicios_Publicos_2026.docx",
-     "kb": 104,
-     "huella": "02fa8fdb"
+     "kb": 105,
+     "huella": "e9db2e6a"
     },
     "pdf": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Planeacion_y_Servicios_Publicos_2026.pdf",
-     "kb": 283,
-     "huella": "9c756522"
+     "kb": 292,
+     "huella": "048972b3"
     }
    }
   }
@@ -187,12 +187,12 @@
       "docx": {
        "ruta": "informes/general/Informe_de_Gestion_2026.docx",
        "kb": 1894,
-       "huella": "2db661c0"
+       "huella": "7bc8c1eb"
       },
       "pdf": {
        "ruta": "informes/general/Informe_de_Gestion_2026.pdf",
-       "kb": 1134,
-       "huella": "f4eb6dba"
+       "kb": 1135,
+       "huella": "a8157aef"
       }
      }
     },
@@ -203,12 +203,12 @@
       "docx": {
        "ruta": "informes/general/Informe_Consolidado_General_PDM_corte_2026-10-30.docx",
        "kb": 247,
-       "huella": "afbc0509"
+       "huella": "c15a303b"
       },
       "pdf": {
        "ruta": "informes/general/Informe_Consolidado_General_PDM_corte_2026-10-30.pdf",
        "kb": 968,
-       "huella": "facd2ee5"
+       "huella": "0298d22c"
       }
      }
     }

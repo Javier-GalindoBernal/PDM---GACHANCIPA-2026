@@ -56,7 +56,7 @@
       var dif = 0; (D.compartidas || []).forEach(function (c) { if (c.difiere) dif++; });
       V.n = {
         ejes: D.ejes.length, sec: D.secretarias.length, registros: Q.registros, unicas: Q.unicas, compartidas: (D.compartidas || []).length, difieren: dif,
-        cert: (C.certificables || []).length, pend: C.pend_unicas, pend_reg: (C.pendientes || []).length, arrastre: (Q.arrastre || []).length,
+        cert: C.cert_unicas, pend: C.pend_unicas, pend_reg: (C.pendientes || []).length, arrastre: (Q.arrastre || []).length,
         sobre: (Q.sobreejecucion || []).length, fracc: (Q.fraccionarios || []).length, verif: (Q.verificacion || []).length, sin2025: Q.prog_2025_cero, codmax: codMax()
       };
       var sc = D.secretarias.slice().sort(function (a, b) { return b.ind - a.ind; });
@@ -683,14 +683,15 @@
     H.certificables = function (q) {
       var a = alcance(q), C = D.cert, ids = C.certificables.filter(function (i) { var m = metaBy[i]; return (!a.sec || m.car === a.sec) && (!a.eje || m.eje === a.eje); });
       var ambito = a.sec || a.eje ? " en " + nombreAlcance(a) : "";
-      var t = "Hay " + ids.length + " " + plural(ids.length, "meta certificable", "metas certificables") + ambito + ": cumplieron lo programado y no tienen programación en " + CORTE.posteriores + ".";
+      var nc = Object.keys(ids.reduce(function (o, i) { o[i.split("|")[1]] = 1; return o; }, {})).length;
+      var t = "Hay " + nc + " " + plural(nc, "meta certificable", "metas certificables") + ambito + ": cumplieron lo programado y no tienen programación en " + CORTE.posteriores + ".";
       if (!a.sec && !a.eje) t += " Además, " + C.pend_unicas + " metas únicas (" + C.pendientes.length + " filas) van al 100% pero tienen programación posterior y se certifican al cierre.";
-      return resp(t, { datos: { certificables: ids.length, pendientes_unicas: C.pend_unicas, pendientes_registros: C.pendientes.length }, enlaces: [{ texto: "Logros y metas cumplidas", hash: "#/logros" }], sugerencias: ["¿Cuántas metas están al 100% con programación posterior?", "¿Qué es una meta certificable?"] });
+      return resp(t, { datos: { certificables: nc, pendientes_unicas: C.pend_unicas, pendientes_registros: C.pendientes.length }, enlaces: [{ texto: "Logros y metas cumplidas", hash: "#/logros" }], sugerencias: ["¿Cuántas metas están al 100% con programación posterior?", "¿Qué es una meta certificable?"] });
     };
     H.pendientes = function (q) {
       var C = D.cert;
-      return resp("Hay " + C.pend_unicas + " metas únicas (" + C.pendientes.length + " filas) al 100% con programación posterior: se certifican cuando concluya " + CORTE.posteriores + ". Los certificables hoy son " + C.certificables.length + ".",
-        { datos: { pendientes_unicas: C.pend_unicas, pendientes_registros: C.pendientes.length, certificables: C.certificables.length }, enlaces: [{ texto: "Logros y metas cumplidas", hash: "#/logros" }], sugerencias: ["¿Qué es una meta con T4 pendiente?", "¿Cuántas metas son certificables?"] });
+      return resp("Hay " + C.pend_unicas + " metas únicas (" + C.pendientes.length + " filas) al 100% con programación posterior: se certifican cuando concluya " + CORTE.posteriores + ". Los certificables hoy son " + C.cert_unicas + ".",
+        { datos: { pendientes_unicas: C.pend_unicas, pendientes_registros: C.pendientes.length, certificables: C.cert_unicas }, enlaces: [{ texto: "Logros y metas cumplidas", hash: "#/logros" }], sugerencias: ["¿Qué es una meta con T4 pendiente?", "¿Cuántas metas son certificables?"] });
     };
     H.compartidas = function (q) {
       var cs = D.compartidas, cod = q.ents.metas[0];
