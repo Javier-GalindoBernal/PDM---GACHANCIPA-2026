@@ -1,6 +1,6 @@
 {
  "version": 1,
- "corte": "2026-10-30",
+ "corte": "2026-12-31",
  "nota": "Esperados calculados desde 05_salida/cifras/*.json (independiente de datos.js y del motor).",
  "total": 758,
  "adversariales": 77,
@@ -2819,10 +2819,10 @@
    "pregunta": "¿Cuál es la fecha de corte?",
    "intencion": "corte_datos",
    "datos": {
-    "corte": "2026-10-30"
+    "corte": "2026-12-31"
    },
    "contiene": [
-    "30 de octubre de 2026"
+    "31 de diciembre de 2026"
    ]
   },
   {
@@ -2833,7 +2833,7 @@
     "corte_datos"
    ],
    "contiene": [
-    "30 de octubre de 2026"
+    "31 de diciembre de 2026"
    ]
   },
   {
