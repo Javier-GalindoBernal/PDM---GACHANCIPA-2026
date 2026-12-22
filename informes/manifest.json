@@ -1,7 +1,7 @@
 {
  "corte": "2026-12-31",
  "vigencia": 2026,
- "generado": "2026-12-21T12:33:28",
+ "generado": "2026-12-22T09:54:19",
  "secretarias": [
   {
    "carpeta": "secretaria-desarrollo-agropecuario",
@@ -18,7 +18,7 @@
     "pdf": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Desarrollo_Agropecuario_2026.pdf",
      "kb": 294,
-     "huella": "039e6c33"
+     "huella": "d24c4fc9"
     }
    }
   },
@@ -37,7 +37,7 @@
     "pdf": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Desarrollo_Institucional_2026.pdf",
      "kb": 114,
-     "huella": "8dba960c"
+     "huella": "8353ed38"
     }
    }
   },
@@ -56,7 +56,7 @@
     "pdf": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Desarrollo_Social_2026.pdf",
      "kb": 313,
-     "huella": "a4971fcf"
+     "huella": "87e7d036"
     }
    }
   },
@@ -75,7 +75,7 @@
     "pdf": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Educacion_y_Cultura_2026.pdf",
      "kb": 340,
-     "huella": "8bb1a976"
+     "huella": "787c2f71"
     }
    }
   },
@@ -94,7 +94,7 @@
     "pdf": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Secretaria_General_2026.pdf",
      "kb": 194,
-     "huella": "139de995"
+     "huella": "f9e63342"
     }
    }
   },
@@ -113,7 +113,7 @@
     "pdf": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Gobierno_2026.pdf",
      "kb": 280,
-     "huella": "03a10188"
+     "huella": "99ba0a48"
     }
    }
   },
@@ -132,7 +132,7 @@
     "pdf": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Hacienda_2026.pdf",
      "kb": 114,
-     "huella": "7e2aab59"
+     "huella": "d46d098a"
     }
    }
   },
@@ -151,7 +151,7 @@
     "pdf": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Obras_Publicas_2026.pdf",
      "kb": 225,
-     "huella": "0d11a223"
+     "huella": "9d7a4e7b"
     }
    }
   },
@@ -170,7 +170,7 @@
     "pdf": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Planeacion_y_Servicios_Publicos_2026.pdf",
      "kb": 292,
-     "huella": "e9ade64f"
+     "huella": "2b01620d"
     }
    }
   }
@@ -192,7 +192,7 @@
       "pdf": {
        "ruta": "informes/general/Informe_de_Gestion_2026.pdf",
        "kb": 1201,
-       "huella": "7d67badb"
+       "huella": "acd13ded"
       }
      }
     },
@@ -208,7 +208,7 @@
       "pdf": {
        "ruta": "informes/general/Informe_Consolidado_General_PDM_corte_2026-12-31.pdf",
        "kb": 965,
-       "huella": "652428d3"
+       "huella": "0362ac7e"
       }
      }
     }
@@ -216,9 +216,25 @@
   },
   {
    "anio": 2025,
-   "estado": "pendiente",
-   "informes": [],
-   "nota": "El informe general de cierre 2025 aún no se ha generado."
+   "estado": "disponible",
+   "informes": [
+    {
+     "titulo": "Informe de cierre de la vigencia 2025",
+     "descripcion": "Avance del año y del segundo semestre, por secretaría y por meta.",
+     "archivos": {
+      "docx": {
+       "ruta": "informes/general/Informe_de_Cierre_2025.docx",
+       "kb": 1748,
+       "huella": "b26e902a"
+      },
+      "pdf": {
+       "ruta": "informes/general/Informe_de_Cierre_2025.pdf",
+       "kb": 823,
+       "huella": "3809be5c"
+      }
+     }
+    }
+   ]
   }
  ]
 }
