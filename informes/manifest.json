@@ -1,24 +1,24 @@
 {
  "corte": "2026-12-31",
  "vigencia": 2026,
- "generado": "2026-12-22T14:00:36",
+ "generado": "2026-12-22T16:28:06",
  "secretarias": [
   {
    "carpeta": "secretaria-desarrollo-agropecuario",
    "nombre": "Secretaría de Desarrollo Agropecuario, Económico y Ambiente",
    "corto": "Desarrollo Agropecuario",
-   "indicador": 92.8,
+   "indicador": 94.5,
    "metas": 35,
    "archivos": {
     "docx": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Desarrollo_Agropecuario_2026.docx",
      "kb": 106,
-     "huella": "f26b6860"
+     "huella": "c5eb7112"
     },
     "pdf": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Desarrollo_Agropecuario_2026.pdf",
-     "kb": 292,
-     "huella": "84d1108e"
+     "kb": 291,
+     "huella": "095226cd"
     }
    }
   },
@@ -37,7 +37,7 @@
     "pdf": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Desarrollo_Institucional_2026.pdf",
      "kb": 114,
-     "huella": "9c551440"
+     "huella": "9dc2e79c"
     }
    }
   },
@@ -56,7 +56,7 @@
     "pdf": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Desarrollo_Social_2026.pdf",
      "kb": 305,
-     "huella": "0e03a1bc"
+     "huella": "9fd1aeaa"
     }
    }
   },
@@ -75,7 +75,7 @@
     "pdf": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Educacion_y_Cultura_2026.pdf",
      "kb": 338,
-     "huella": "cd7d38dd"
+     "huella": "3f81e0e5"
     }
    }
   },
@@ -83,18 +83,18 @@
    "carpeta": "secretaria-general",
    "nombre": "Secretaría General",
    "corto": "Secretaría General",
-   "indicador": 63.5,
+   "indicador": 81.9,
    "metas": 8,
    "archivos": {
     "docx": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Secretaria_General_2026.docx",
      "kb": 73,
-     "huella": "34d297c2"
+     "huella": "bfe55fb6"
     },
     "pdf": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Secretaria_General_2026.pdf",
-     "kb": 194,
-     "huella": "3fcd27d9"
+     "kb": 196,
+     "huella": "b8c58201"
     }
    }
   },
@@ -102,18 +102,18 @@
    "carpeta": "secretaria-gobierno",
    "nombre": "Secretaría de Gobierno",
    "corto": "Gobierno",
-   "indicador": 87.6,
+   "indicador": 94.8,
    "metas": 32,
    "archivos": {
     "docx": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Gobierno_2026.docx",
-     "kb": 93,
-     "huella": "bf3d3fef"
+     "kb": 92,
+     "huella": "4e5c1041"
     },
     "pdf": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Gobierno_2026.pdf",
-     "kb": 280,
-     "huella": "b2df21a2"
+     "kb": 270,
+     "huella": "6b2e9650"
     }
    }
   },
@@ -132,7 +132,7 @@
     "pdf": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Hacienda_2026.pdf",
      "kb": 114,
-     "huella": "9a864f40"
+     "huella": "6f423172"
     }
    }
   },
@@ -140,18 +140,18 @@
    "carpeta": "secretaria-obras-publicas",
    "nombre": "Secretaría de Obras Públicas",
    "corto": "Obras Públicas",
-   "indicador": 91.8,
+   "indicador": 92.0,
    "metas": 16,
    "archivos": {
     "docx": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Obras_Publicas_2026.docx",
      "kb": 81,
-     "huella": "d5caebb3"
+     "huella": "30e55f1d"
     },
     "pdf": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Obras_Publicas_2026.pdf",
-     "kb": 225,
-     "huella": "0be35e06"
+     "kb": 223,
+     "huella": "b552aa76"
     }
    }
   },
@@ -159,18 +159,18 @@
    "carpeta": "secretaria-planeacion-servicios-publicos",
    "nombre": "Secretaría de Planeación y Servicios Públicos",
    "corto": "Planeación y Servicios Públicos",
-   "indicador": 75.6,
+   "indicador": 91.4,
    "metas": 33,
    "archivos": {
     "docx": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Planeacion_y_Servicios_Publicos_2026.docx",
      "kb": 105,
-     "huella": "03d4ffe4"
+     "huella": "9ddd167c"
     },
     "pdf": {
      "ruta": "informes/secretarias/Informe_Seguimiento_Planeacion_y_Servicios_Publicos_2026.pdf",
-     "kb": 292,
-     "huella": "426f73c8"
+     "kb": 285,
+     "huella": "822949e3"
     }
    }
   }
@@ -186,13 +186,13 @@
      "archivos": {
       "docx": {
        "ruta": "informes/general/Informe_de_Gestion_2026.docx",
-       "kb": 1966,
-       "huella": "79dbdcd3"
+       "kb": 1965,
+       "huella": "52fd7501"
       },
       "pdf": {
        "ruta": "informes/general/Informe_de_Gestion_2026.pdf",
-       "kb": 1194,
-       "huella": "61921ca7"
+       "kb": 1186,
+       "huella": "f5aab06d"
       }
      }
     },
@@ -203,12 +203,12 @@
       "docx": {
        "ruta": "informes/general/Informe_Consolidado_General_PDM_corte_2026-12-31.docx",
        "kb": 246,
-       "huella": "8f3159a1"
+       "huella": "a00721f2"
       },
       "pdf": {
        "ruta": "informes/general/Informe_Consolidado_General_PDM_corte_2026-12-31.pdf",
-       "kb": 961,
-       "huella": "2d03ee09"
+       "kb": 956,
+       "huella": "22773af4"
       }
      }
     }
@@ -225,12 +225,12 @@
       "docx": {
        "ruta": "informes/general/Informe_de_Cierre_2025.docx",
        "kb": 1748,
-       "huella": "a558ed70"
+       "huella": "af236f99"
       },
       "pdf": {
        "ruta": "informes/general/Informe_de_Cierre_2025.pdf",
-       "kb": 823,
-       "huella": "99856289"
+       "kb": 822,
+       "huella": "a9ff0dfd"
       }
      }
     }
