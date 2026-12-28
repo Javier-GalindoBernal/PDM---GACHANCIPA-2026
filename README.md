@@ -10,4 +10,4 @@ Portal tipo dashboard de la Alcaldía Municipal de Gachancipá, Cundinamarca (me
 - **Descargas:** informe de cada secretaría y generales del Plan por año, en Word y PDF (carpeta `informes/`).
 - `tablero.html`: versión de una sola página del tablero.
 
-Elaborado por el profesional Javier Galindo Bernal — Administrador Público, Especialista en Big Data y Analítica de Datos. Secretaría de Planeación y Servicios Públicos de Gachancipá, Cundinamarca · 2026.
+Elaborado por el profesional Javier Galindo Bernal — Administrador Público, Especialista en Big Data y Analítica de Datos. Secretaría de Planeación Territorial y Servicios Públicos de Gachancipá, Cundinamarca · 2026.

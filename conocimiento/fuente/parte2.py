@@ -149,13 +149,13 @@ C = "fuentes"
 I("fuentes_datos", C, "¿De dónde salen las cifras?|cuáles son las fuentes|qué fuentes usa el portal|de dónde vienen los datos|quién reporta los datos|qué archivos se usaron|en qué se basan los datos",
   "", "Metodología y fuentes|#/metodologia", "no_recalcula,huellas,metodologia_dnp", H="fuentes")
 I("creditos", C, "¿Quién elaboró el portal?|quién hizo el tablero|créditos|quién lo desarrolló|de quién es este portal|quién es Javier Galindo|quién está detrás del seguimiento",
-  "El portal fue elaborado por el profesional Javier Galindo Bernal, Administrador Público y Especialista en Big Data y Analítica de Datos, en la Secretaría de Planeación y Servicios Públicos de Gachancipá, Cundinamarca (2026). La identidad visual se basa en el sistema GOV.CO.",
+  "El portal fue elaborado por el profesional Javier Galindo Bernal, Administrador Público y Especialista en Big Data y Analítica de Datos, en la Secretaría de Planeación Territorial y Servicios Públicos de Gachancipá, Cundinamarca (2026). La identidad visual se basa en el sistema GOV.CO.",
   "Metodología y fuentes|#/metodologia", "fuentes_datos,sede_electronica")
 I("sede_electronica", C, "¿Dónde está la página de la Alcaldía?|sitio web oficial de Gachancipá|sede electrónica de la alcaldía|dónde veo más información de la alcaldía|cuál es la página oficial|enlace de la alcaldía",
   "La sede electrónica de la Alcaldía de Gachancipá está en gachancipa-cundinamarca.gov.co; allí encuentras trámites, noticias y datos de contacto. Este portal es solo de seguimiento al Plan.",
   "Metodología y fuentes|#/metodologia", "creditos,lim_tramites")
 I("reportes_secretarias", C, "¿Quién alimenta los datos?|quién reporta el avance de las metas|cómo reportan las secretarías|de dónde sacan los datos las secretarías|quién carga la información de cada meta|cómo llega el avance de cada secretaría a Planeación|qué hacen las secretarías para reportar",
-  "Cada secretaría reporta el avance de sus metas en su archivo de seguimiento, con corte a la fecha acordada. Planeación y Servicios Públicos consolida, valida contra la fuente y genera las cifras oficiales que muestra el portal.",
+  "Cada secretaría reporta el avance de sus metas en su archivo de seguimiento, con corte a la fecha acordada. Planeación Territorial y Servicios Públicos consolida, valida contra la fuente y genera las cifras oficiales que muestra el portal.",
   "Metodología y fuentes|#/metodologia", "no_recalcula,frecuencia_corte")
 I("datos_para_descargar", C, "¿Puedo usar los datos en mis propios análisis?|dónde descargo los datos abiertos|cómo obtengo la base de datos de metas|puedo descargar toda la base|hay archivo con todas las metas|cómo saco todos los datos del portal",
   "Sí: en el Explorador de metas puedes exportar a CSV todas las metas o solo las filtradas (programado, ejecutado, avances, indicador y estado). Los informes en Word y PDF están en la página Informes.",
