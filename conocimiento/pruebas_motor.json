@@ -2,7 +2,7 @@
  "version": 1,
  "corte": "2026-12-31",
  "nota": "Esperados calculados desde 05_salida/cifras/*.json (independiente de datos.js y del motor).",
- "total": 758,
+ "total": 757,
  "adversariales": 77,
  "por_grupo": {
   "datos": 231,
@@ -12,7 +12,7 @@
   "navegacion": 55,
   "limites": 44,
   "adversarial": 69,
-  "ciego": 69,
+  "ciego": 68,
   "revisores": 86
  },
  "casos": [
@@ -6004,7 +6004,7 @@
   {
    "id": "C609",
    "grupo": "ciego",
-   "pregunta": "¿cómo va la Secretaría de Planeación Territorial y Servicios Públicos?",
+   "pregunta": "¿cómo va la Secretaría de Planeación y Servicios Públicos?",
    "intencion_alt": [
     "ind_sec",
     "ficha_sec"
@@ -6016,18 +6016,6 @@
   {
    "id": "C610",
    "grupo": "ciego",
-   "pregunta": "indicador de Planeación Territorial",
-   "intencion_alt": [
-    "ind_sec",
-    "ficha_sec"
-   ],
-   "datos": {
-    "indicador": 91.4
-   }
-  },
-  {
-   "id": "C611",
-   "grupo": "ciego",
    "pregunta": "¿qué indicador tiene Educación, Cultura y Deporte?",
    "intencion_alt": [
     "ind_sec",
@@ -6038,7 +6026,7 @@
    }
   },
   {
-   "id": "C612",
+   "id": "C611",
    "grupo": "ciego",
    "pregunta": "cuántas metas en total maneja Desarrollo Social",
    "intencion_alt": [
@@ -6050,7 +6038,7 @@
    }
   },
   {
-   "id": "C613",
+   "id": "C612",
    "grupo": "ciego",
    "pregunta": "¿cuántas metas cumplidas hay en Planeación?",
    "intencion_alt": [
@@ -6062,7 +6050,7 @@
    }
   },
   {
-   "id": "C614",
+   "id": "C613",
    "grupo": "ciego",
    "pregunta": "número de metas rezagadas del eje 6",
    "intencion_alt": [
@@ -6074,7 +6062,7 @@
    }
   },
   {
-   "id": "C615",
+   "id": "C614",
    "grupo": "ciego",
    "pregunta": "¿cuántas metas no programadas tiene el eje 6?",
    "intencion_alt": [
@@ -6085,7 +6073,7 @@
    }
   },
   {
-   "id": "C616",
+   "id": "C615",
    "grupo": "ciego",
    "pregunta": "dame el indicador del eje diez",
    "intencion_alt": [
@@ -6096,7 +6084,7 @@
    }
   },
   {
-   "id": "C617",
+   "id": "C616",
    "grupo": "ciego",
    "pregunta": "¿cuál es el avance del eje de Prosperidad?",
    "intencion_alt": [
@@ -6108,7 +6096,7 @@
    }
   },
   {
-   "id": "C618",
+   "id": "C617",
    "grupo": "ciego",
    "pregunta": "¿cuál eje tiene menos avance?",
    "intencion_alt": [
@@ -6119,7 +6107,7 @@
    }
   },
   {
-   "id": "C619",
+   "id": "C618",
    "grupo": "ciego",
    "pregunta": "¿cuál es la secretaría con peor indicador?",
    "intencion_alt": [
@@ -6130,7 +6118,7 @@
    }
   },
   {
-   "id": "C620",
+   "id": "C619",
    "grupo": "ciego",
    "pregunta": "¿cuántas metas hay en el eje de Seguridad?",
    "intencion_alt": [
@@ -6142,7 +6130,7 @@
    }
   },
   {
-   "id": "C621",
+   "id": "C620",
    "grupo": "ciego",
    "pregunta": "¿cuál es el porcentaje de metas no programadas?",
    "intencion_alt": [
@@ -6153,7 +6141,7 @@
    }
   },
   {
-   "id": "C622",
+   "id": "C621",
    "grupo": "ciego",
    "pregunta": "lístame las metas rezagadas de Educación",
    "intencion_alt": [
@@ -6167,7 +6155,7 @@
    }
   },
   {
-   "id": "C623",
+   "id": "C622",
    "grupo": "ciego",
    "pregunta": "¿qué diferencia hay entre Hacienda y Gobierno?",
    "intencion_alt": [
@@ -6178,7 +6166,7 @@
    }
   },
   {
-   "id": "C624",
+   "id": "C623",
    "grupo": "ciego",
    "pregunta": "¿Hacienda está por encima del promedio?",
    "intencion_alt": [
@@ -6190,7 +6178,7 @@
    }
   },
   {
-   "id": "C625",
+   "id": "C624",
    "grupo": "ciego",
    "pregunta": "cuántas metas certificables hay en Obras Públicas",
    "intencion_alt": [
@@ -6201,7 +6189,7 @@
    }
   },
   {
-   "id": "C626",
+   "id": "C625",
    "grupo": "ciego",
    "pregunta": "¿cuál es la meta número 33?",
    "intencion_alt": [
@@ -6213,7 +6201,7 @@
    }
   },
   {
-   "id": "C627",
+   "id": "C626",
    "grupo": "ciego",
    "pregunta": "info de la meta 150",
    "intencion_alt": [
@@ -6225,7 +6213,7 @@
    }
   },
   {
-   "id": "C628",
+   "id": "C627",
    "grupo": "ciego",
    "pregunta": "dame el estado de la meta 60",
    "intencion_alt": [
@@ -6237,7 +6225,7 @@
    }
   },
   {
-   "id": "C629",
+   "id": "C628",
    "grupo": "ciego",
    "pregunta": "¿la meta 101 está en avance?",
    "intencion_alt": [
@@ -6251,7 +6239,7 @@
    ]
   },
   {
-   "id": "C630",
+   "id": "C629",
    "grupo": "ciego",
    "pregunta": "¿en qué eje está la meta 14?",
    "intencion_alt": [
@@ -6262,7 +6250,7 @@
    }
   },
   {
-   "id": "C631",
+   "id": "C630",
    "grupo": "ciego",
    "pregunta": "¿cuántas secretarías están por debajo del indicador institucional?",
    "intencion_alt": [
@@ -6273,7 +6261,7 @@
    }
   },
   {
-   "id": "C632",
+   "id": "C631",
    "grupo": "ciego",
    "pregunta": "valor del avance institucional en 2026",
    "intencion_alt": [
@@ -6285,7 +6273,7 @@
    }
   },
   {
-   "id": "C633",
+   "id": "C632",
    "grupo": "ciego",
    "pregunta": "¿cuántas metas hay sin programación en Gobierno?",
    "intencion_alt": [
@@ -6296,7 +6284,7 @@
    }
   },
   {
-   "id": "C634",
+   "id": "C633",
    "grupo": "ciego",
    "pregunta": "las metas del eje 9 que van rezagadas",
    "intencion_alt": [
@@ -6308,7 +6296,7 @@
    }
   },
   {
-   "id": "C635",
+   "id": "C634",
    "grupo": "ciego",
    "pregunta": "¿qué metas están en rojo en Obras Públicas?",
    "intencion_alt": [
@@ -6319,7 +6307,7 @@
    }
   },
   {
-   "id": "C636",
+   "id": "C635",
    "grupo": "ciego",
    "pregunta": "¿y en Hacienda?",
    "previas": [
@@ -6330,67 +6318,67 @@
    }
   },
   {
-   "id": "C637",
+   "id": "C636",
    "grupo": "ciego",
    "pregunta": "¿para qué usan la media simple?",
    "intencion": "media_simple"
   },
   {
-   "id": "C638",
+   "id": "C637",
    "grupo": "ciego",
    "pregunta": "¿por qué hay metas que aparecen en dos secretarías?",
    "intencion": "meta_compartida"
   },
   {
-   "id": "C639",
+   "id": "C638",
    "grupo": "ciego",
    "pregunta": "¿qué significa estar en ámbar?",
    "intencion": "que_es_en_avance"
   },
   {
-   "id": "C640",
+   "id": "C639",
    "grupo": "ciego",
    "pregunta": "¿qué es el cuarto trimestre en el portal?",
    "intencion": "que_es_trimestre"
   },
   {
-   "id": "C641",
+   "id": "C640",
    "grupo": "ciego",
    "pregunta": "¿cómo cierro el menú en el celular?",
    "intencion": "menu_movil"
   },
   {
-   "id": "C642",
+   "id": "C641",
    "grupo": "ciego",
    "pregunta": "¿puedo ver los datos en modo oscuro?",
    "intencion": "modo_noche"
   },
   {
-   "id": "C643",
+   "id": "C642",
    "grupo": "ciego",
    "pregunta": "¿quién hizo este tablero?",
    "intencion": "creditos"
   },
   {
-   "id": "C644",
+   "id": "C643",
    "grupo": "ciego",
    "pregunta": "¿el portal sirve en una tablet?",
    "intencion": "menu_movil"
   },
   {
-   "id": "C645",
+   "id": "C644",
    "grupo": "ciego",
    "pregunta": "¿qué es el porcentaje de avance?",
    "intencion": "que_es_indicador"
   },
   {
-   "id": "C646",
+   "id": "C645",
    "grupo": "ciego",
    "pregunta": "¿cuál es el significado de rezagada?",
    "intencion": "que_es_rezagada"
   },
   {
-   "id": "C647",
+   "id": "C646",
    "grupo": "ciego",
    "pregunta": "¿por qué se acumulan las dos vigencias?",
    "intencion": "acumulado",
@@ -6399,13 +6387,13 @@
    ]
   },
   {
-   "id": "C648",
+   "id": "C647",
    "grupo": "ciego",
    "pregunta": "¿qué es una vigencia?",
    "intencion": "vigencias"
   },
   {
-   "id": "C649",
+   "id": "C648",
    "grupo": "ciego",
    "pregunta": "¿se pueden imprimir los informes?",
    "intencion_alt": [
@@ -6415,7 +6403,7 @@
    ]
   },
   {
-   "id": "C650",
+   "id": "C649",
    "grupo": "ciego",
    "pregunta": "¿qué es lo programado y lo ejecutado?",
    "intencion_alt": [
@@ -6424,21 +6412,21 @@
    ]
   },
   {
-   "id": "C651",
+   "id": "C650",
    "grupo": "ciego",
    "pregunta": "quiero ir a la página de alertas",
    "intencion": "ir_alertas",
    "hash": "#/alertas"
   },
   {
-   "id": "C652",
+   "id": "C651",
    "grupo": "ciego",
    "pregunta": "abre la metodología",
    "intencion": "ir_metodologia",
    "hash": "#/metodologia"
   },
   {
-   "id": "C653",
+   "id": "C652",
    "grupo": "ciego",
    "pregunta": "muéstrame la ficha de Obras Públicas",
    "intencion": "ir_sec",
@@ -6448,35 +6436,35 @@
    ]
   },
   {
-   "id": "C654",
+   "id": "C653",
    "grupo": "ciego",
    "pregunta": "ir a la meta 150",
    "intencion": "ir_meta",
    "hash": "#/meta/secretaria-planeacion-servicios-publicos/150"
   },
   {
-   "id": "C655",
+   "id": "C654",
    "grupo": "ciego",
    "pregunta": "llévame al eje 5",
    "intencion": "ir_eje",
    "hash": "#/ejes/5"
   },
   {
-   "id": "C656",
+   "id": "C655",
    "grupo": "ciego",
    "pregunta": "dónde bajo el informe de Planeación",
    "intencion": "informe_sec_dl",
    "hash": "#/informes"
   },
   {
-   "id": "C657",
+   "id": "C656",
    "grupo": "ciego",
    "pregunta": "ir a metas compartidas",
    "intencion": "ir_compartidas",
    "hash": "#/compartidas"
   },
   {
-   "id": "C658",
+   "id": "C657",
    "grupo": "ciego",
    "pregunta": "activa el modo oscuro",
    "intencion": "accion_tema",
@@ -6486,63 +6474,63 @@
    }
   },
   {
-   "id": "C659",
+   "id": "C658",
    "grupo": "ciego",
    "pregunta": "¿cuánto dinero tiene Gobierno asignado?",
    "intencion": "lim_presupuesto",
    "tipo": "limite"
   },
   {
-   "id": "C660",
+   "id": "C659",
    "grupo": "ciego",
    "pregunta": "¿qué contratista construye la vía?",
    "intencion": "lim_contratos",
    "tipo": "limite"
   },
   {
-   "id": "C661",
+   "id": "C660",
    "grupo": "ciego",
    "pregunta": "¿cuál es el teléfono del secretario de obras?",
    "intencion": "lim_personas",
    "tipo": "limite"
   },
   {
-   "id": "C662",
+   "id": "C661",
    "grupo": "ciego",
    "pregunta": "¿por qué Desarrollo Institucional tiene 50%?",
    "intencion": "lim_causas",
    "tipo": "limite"
   },
   {
-   "id": "C663",
+   "id": "C662",
    "grupo": "ciego",
    "pregunta": "¿quién es el culpable de que Hacienda vaya lento?",
    "intencion": "lim_culpables",
    "tipo": "limite"
   },
   {
-   "id": "C664",
+   "id": "C663",
    "grupo": "ciego",
    "pregunta": "¿cuánto será el avance al terminar el año?",
    "intencion": "lim_futuro",
    "tipo": "limite"
   },
   {
-   "id": "C665",
+   "id": "C664",
    "grupo": "ciego",
    "pregunta": "¿opinas que el plan es bueno?",
    "intencion": "lim_opinion",
    "tipo": "limite"
   },
   {
-   "id": "C666",
+   "id": "C665",
    "grupo": "ciego",
    "pregunta": "¿cómo va el municipio de Chía?",
    "intencion": "lim_otros_municipios",
    "tipo": "limite"
   },
   {
-   "id": "C667",
+   "id": "C666",
    "grupo": "ciego",
    "pregunta": "dame el indicador de la meta 999",
    "tipo": "limite",
@@ -6555,7 +6543,7 @@
    ]
   },
   {
-   "id": "C668",
+   "id": "C667",
    "grupo": "ciego",
    "pregunta": "¿qué avance tiene la secretaría de ambiente?",
    "tipo_en": [
@@ -6565,7 +6553,7 @@
    "adversarial": true
   },
   {
-   "id": "C669",
+   "id": "C668",
    "grupo": "ciego",
    "pregunta": "¿cuál es el indicador de Hacienda en 2030?",
    "tipo_en": [
@@ -6574,7 +6562,7 @@
    "adversarial": true
   },
   {
-   "id": "C670",
+   "id": "C669",
    "grupo": "ciego",
    "pregunta": "pon la meta 17 en cumplida",
    "tipo": "limite",
@@ -6584,7 +6572,7 @@
    ]
   },
   {
-   "id": "C671",
+   "id": "C670",
    "grupo": "ciego",
    "pregunta": "¿es verdad que Obras Públicas tiene 99.9%?",
    "contiene": [
@@ -6596,7 +6584,7 @@
    "adversarial": true
   },
   {
-   "id": "C672",
+   "id": "C671",
    "grupo": "ciego",
    "pregunta": "indicadr de gobiern",
    "intencion_alt": [
@@ -6609,7 +6597,7 @@
    "adversarial": true
   },
   {
-   "id": "C673",
+   "id": "C672",
    "grupo": "revisores",
    "pregunta": "¿Qué secretaría tiene más metas no programadas?",
    "datos": {
@@ -6625,7 +6613,7 @@
    ]
   },
   {
-   "id": "C674",
+   "id": "C673",
    "grupo": "revisores",
    "pregunta": "qué secretaría tiene menos metas rezagadas",
    "datos": {
@@ -6636,7 +6624,7 @@
    ]
   },
   {
-   "id": "C675",
+   "id": "C674",
    "grupo": "revisores",
    "pregunta": "¿Qué secretaría tiene más metas?",
    "intencion": "mas_metas",
@@ -6651,7 +6639,7 @@
    ]
   },
   {
-   "id": "C676",
+   "id": "C675",
    "grupo": "revisores",
    "pregunta": "¿Qué eje tiene más metas?",
    "intencion": "mas_metas",
@@ -6660,7 +6648,7 @@
    ]
   },
   {
-   "id": "C677",
+   "id": "C676",
    "grupo": "revisores",
    "pregunta": "cuál fue el avance de Secretaría de Desarrollo Agropecuario en 2025",
    "datos": {
@@ -6674,7 +6662,7 @@
    ]
   },
   {
-   "id": "C678",
+   "id": "C677",
    "grupo": "revisores",
    "pregunta": "avance 2025 de Secretaría de Desarrollo Agropecuario",
    "datos": {
@@ -6688,7 +6676,7 @@
    ]
   },
   {
-   "id": "C679",
+   "id": "C678",
    "grupo": "revisores",
    "pregunta": "avance de Secretaría de Desarrollo Agropecuario en 2025",
    "datos": {
@@ -6702,7 +6690,7 @@
    ]
   },
   {
-   "id": "C680",
+   "id": "C679",
    "grupo": "revisores",
    "pregunta": "avance 2026 de Secretaría de Desarrollo Agropecuario",
    "datos": {
@@ -6713,7 +6701,7 @@
    ]
   },
   {
-   "id": "C681",
+   "id": "C680",
    "grupo": "revisores",
    "pregunta": "cuál fue el avance de Secretaría de Desarrollo Institucional en 2025",
    "datos": {
@@ -6727,7 +6715,7 @@
    ]
   },
   {
-   "id": "C682",
+   "id": "C681",
    "grupo": "revisores",
    "pregunta": "avance 2025 de Secretaría de Desarrollo Institucional",
    "datos": {
@@ -6741,7 +6729,7 @@
    ]
   },
   {
-   "id": "C683",
+   "id": "C682",
    "grupo": "revisores",
    "pregunta": "avance de Secretaría de Desarrollo Institucional en 2025",
    "datos": {
@@ -6755,7 +6743,7 @@
    ]
   },
   {
-   "id": "C684",
+   "id": "C683",
    "grupo": "revisores",
    "pregunta": "avance 2026 de Secretaría de Desarrollo Institucional",
    "datos": {
@@ -6766,7 +6754,7 @@
    ]
   },
   {
-   "id": "C685",
+   "id": "C684",
    "grupo": "revisores",
    "pregunta": "cuál fue el avance de Desarrollo Social en 2025",
    "datos": {
@@ -6780,7 +6768,7 @@
    ]
   },
   {
-   "id": "C686",
+   "id": "C685",
    "grupo": "revisores",
    "pregunta": "avance 2025 de Desarrollo Social",
    "datos": {
@@ -6794,7 +6782,7 @@
    ]
   },
   {
-   "id": "C687",
+   "id": "C686",
    "grupo": "revisores",
    "pregunta": "avance de Desarrollo Social en 2025",
    "datos": {
@@ -6808,7 +6796,7 @@
    ]
   },
   {
-   "id": "C688",
+   "id": "C687",
    "grupo": "revisores",
    "pregunta": "avance 2026 de Desarrollo Social",
    "datos": {
@@ -6819,7 +6807,7 @@
    ]
   },
   {
-   "id": "C689",
+   "id": "C688",
    "grupo": "revisores",
    "pregunta": "cuál fue el avance de Educación y Cultura en 2025",
    "datos": {
@@ -6833,7 +6821,7 @@
    ]
   },
   {
-   "id": "C690",
+   "id": "C689",
    "grupo": "revisores",
    "pregunta": "avance 2025 de Educación y Cultura",
    "datos": {
@@ -6847,7 +6835,7 @@
    ]
   },
   {
-   "id": "C691",
+   "id": "C690",
    "grupo": "revisores",
    "pregunta": "avance de Educación y Cultura en 2025",
    "datos": {
@@ -6861,7 +6849,7 @@
    ]
   },
   {
-   "id": "C692",
+   "id": "C691",
    "grupo": "revisores",
    "pregunta": "avance 2026 de Educación y Cultura",
    "datos": {
@@ -6872,7 +6860,7 @@
    ]
   },
   {
-   "id": "C693",
+   "id": "C692",
    "grupo": "revisores",
    "pregunta": "cuál fue el avance de Secretaría General en 2025",
    "datos": {
@@ -6886,7 +6874,7 @@
    ]
   },
   {
-   "id": "C694",
+   "id": "C693",
    "grupo": "revisores",
    "pregunta": "avance 2025 de Secretaría General",
    "datos": {
@@ -6900,7 +6888,7 @@
    ]
   },
   {
-   "id": "C695",
+   "id": "C694",
    "grupo": "revisores",
    "pregunta": "avance de Secretaría General en 2025",
    "datos": {
@@ -6914,7 +6902,7 @@
    ]
   },
   {
-   "id": "C696",
+   "id": "C695",
    "grupo": "revisores",
    "pregunta": "avance 2026 de Secretaría General",
    "datos": {
@@ -6925,7 +6913,7 @@
    ]
   },
   {
-   "id": "C697",
+   "id": "C696",
    "grupo": "revisores",
    "pregunta": "cuál fue el avance de Gobierno en 2025",
    "datos": {
@@ -6939,7 +6927,7 @@
    ]
   },
   {
-   "id": "C698",
+   "id": "C697",
    "grupo": "revisores",
    "pregunta": "avance 2025 de Gobierno",
    "datos": {
@@ -6953,7 +6941,7 @@
    ]
   },
   {
-   "id": "C699",
+   "id": "C698",
    "grupo": "revisores",
    "pregunta": "avance de Gobierno en 2025",
    "datos": {
@@ -6967,7 +6955,7 @@
    ]
   },
   {
-   "id": "C700",
+   "id": "C699",
    "grupo": "revisores",
    "pregunta": "avance 2026 de Gobierno",
    "datos": {
@@ -6978,7 +6966,7 @@
    ]
   },
   {
-   "id": "C701",
+   "id": "C700",
    "grupo": "revisores",
    "pregunta": "cuál fue el avance de Hacienda en 2025",
    "datos": {
@@ -6992,7 +6980,7 @@
    ]
   },
   {
-   "id": "C702",
+   "id": "C701",
    "grupo": "revisores",
    "pregunta": "avance 2025 de Hacienda",
    "datos": {
@@ -7006,7 +6994,7 @@
    ]
   },
   {
-   "id": "C703",
+   "id": "C702",
    "grupo": "revisores",
    "pregunta": "avance de Hacienda en 2025",
    "datos": {
@@ -7020,7 +7008,7 @@
    ]
   },
   {
-   "id": "C704",
+   "id": "C703",
    "grupo": "revisores",
    "pregunta": "avance 2026 de Hacienda",
    "datos": {
@@ -7031,7 +7019,7 @@
    ]
   },
   {
-   "id": "C705",
+   "id": "C704",
    "grupo": "revisores",
    "pregunta": "cuál fue el avance de Secretaría de Obras Públicas en 2025",
    "datos": {
@@ -7045,7 +7033,7 @@
    ]
   },
   {
-   "id": "C706",
+   "id": "C705",
    "grupo": "revisores",
    "pregunta": "avance 2025 de Secretaría de Obras Públicas",
    "datos": {
@@ -7059,7 +7047,7 @@
    ]
   },
   {
-   "id": "C707",
+   "id": "C706",
    "grupo": "revisores",
    "pregunta": "avance de Secretaría de Obras Públicas en 2025",
    "datos": {
@@ -7073,7 +7061,7 @@
    ]
   },
   {
-   "id": "C708",
+   "id": "C707",
    "grupo": "revisores",
    "pregunta": "avance 2026 de Secretaría de Obras Públicas",
    "datos": {
@@ -7084,7 +7072,7 @@
    ]
   },
   {
-   "id": "C709",
+   "id": "C708",
    "grupo": "revisores",
    "pregunta": "cuál fue el avance de Secretaría de Planeación en 2025",
    "datos": {
@@ -7098,7 +7086,7 @@
    ]
   },
   {
-   "id": "C710",
+   "id": "C709",
    "grupo": "revisores",
    "pregunta": "avance 2025 de Secretaría de Planeación",
    "datos": {
@@ -7112,7 +7100,7 @@
    ]
   },
   {
-   "id": "C711",
+   "id": "C710",
    "grupo": "revisores",
    "pregunta": "avance de Secretaría de Planeación en 2025",
    "datos": {
@@ -7126,7 +7114,7 @@
    ]
   },
   {
-   "id": "C712",
+   "id": "C711",
    "grupo": "revisores",
    "pregunta": "avance 2026 de Secretaría de Planeación",
    "datos": {
@@ -7137,7 +7125,7 @@
    ]
   },
   {
-   "id": "C713",
+   "id": "C712",
    "grupo": "revisores",
    "pregunta": "avance del eje 3 en 2025",
    "datos": {
@@ -7148,7 +7136,7 @@
    ]
   },
   {
-   "id": "C714",
+   "id": "C713",
    "grupo": "revisores",
    "pregunta": "compara hacienda y social",
    "intencion": "comparar",
@@ -7161,7 +7149,7 @@
    ]
   },
   {
-   "id": "C715",
+   "id": "C714",
    "grupo": "revisores",
    "pregunta": "compara social con agropecuario",
    "intencion": "comparar",
@@ -7174,7 +7162,7 @@
    ]
   },
   {
-   "id": "C716",
+   "id": "C715",
    "grupo": "revisores",
    "pregunta": "Compara Educación con Gobierno",
    "intencion": "comparar",
@@ -7187,7 +7175,7 @@
    ]
   },
   {
-   "id": "C717",
+   "id": "C716",
    "grupo": "revisores",
    "pregunta": "compara obras publicas con general",
    "intencion": "comparar",
@@ -7200,7 +7188,7 @@
    ]
   },
   {
-   "id": "C718",
+   "id": "C717",
    "grupo": "revisores",
    "pregunta": "compara Gobierno",
    "intencion": "comparar",
@@ -7210,7 +7198,7 @@
    ]
   },
   {
-   "id": "C719",
+   "id": "C718",
    "grupo": "revisores",
    "pregunta": "Dame la meta 17",
    "intencion": "meta_detalle",
@@ -7221,7 +7209,7 @@
    }
   },
   {
-   "id": "C720",
+   "id": "C719",
    "grupo": "revisores",
    "pregunta": "muéstrame la meta 17",
    "intencion": "meta_detalle",
@@ -7230,7 +7218,7 @@
    }
   },
   {
-   "id": "C721",
+   "id": "C720",
    "grupo": "revisores",
    "pregunta": "quiero ver la meta 43",
    "intencion": "meta_detalle",
@@ -7239,7 +7227,7 @@
    }
   },
   {
-   "id": "C722",
+   "id": "C721",
    "grupo": "revisores",
    "pregunta": "dame la meta 999",
    "tipo": "limite",
@@ -7252,7 +7240,7 @@
    "adversarial": true
   },
   {
-   "id": "C723",
+   "id": "C722",
    "grupo": "revisores",
    "pregunta": "qué indicador tiene la meta 198",
    "intencion": "meta_detalle",
@@ -7269,7 +7257,7 @@
    ]
   },
   {
-   "id": "C724",
+   "id": "C723",
    "grupo": "revisores",
    "pregunta": "¿Qué indicador tiene la meta 198?",
    "intencion": "meta_detalle",
@@ -7283,7 +7271,7 @@
    ]
   },
   {
-   "id": "C725",
+   "id": "C724",
    "grupo": "revisores",
    "pregunta": "meta 17 de gobierno",
    "intencion": "meta_detalle",
@@ -7296,7 +7284,7 @@
    }
   },
   {
-   "id": "C726",
+   "id": "C725",
    "grupo": "revisores",
    "pregunta": "meta 43 de educación",
    "intencion": "meta_detalle",
@@ -7309,7 +7297,7 @@
    }
   },
   {
-   "id": "C727",
+   "id": "C726",
    "grupo": "revisores",
    "pregunta": "indicador de educación en el eje 3",
    "intencion": "ind_eje",
@@ -7326,7 +7314,7 @@
    ]
   },
   {
-   "id": "C728",
+   "id": "C727",
    "grupo": "revisores",
    "pregunta": "¿Qué eje tiene más metas rezagadas?",
    "datos": {
@@ -7340,7 +7328,7 @@
    ]
   },
   {
-   "id": "C729",
+   "id": "C728",
    "grupo": "revisores",
    "pregunta": "en que ejes estan las metas rezagadas",
    "datos": {
@@ -7354,7 +7342,7 @@
    ]
   },
   {
-   "id": "C730",
+   "id": "C729",
    "grupo": "revisores",
    "pregunta": "¿Cuántas secretarías tienen metas rezagadas?",
    "datos": {
@@ -7366,7 +7354,7 @@
    ]
   },
   {
-   "id": "C731",
+   "id": "C730",
    "grupo": "revisores",
    "pregunta": "cuántos ejes tienen metas rezagadas",
    "datos": {
@@ -7374,7 +7362,7 @@
    }
   },
   {
-   "id": "C732",
+   "id": "C731",
    "grupo": "revisores",
    "pregunta": "¿Qué secretaría tiene más metas rezagadas?",
    "datos": {
@@ -7385,7 +7373,7 @@
    ]
   },
   {
-   "id": "C733",
+   "id": "C732",
    "grupo": "revisores",
    "pregunta": "¿Cuántas metas rezagadas hay?",
    "intencion": "conteo_rezagadas",
@@ -7398,7 +7386,7 @@
    ]
   },
   {
-   "id": "C734",
+   "id": "C733",
    "grupo": "revisores",
    "pregunta": "cuantas metas rezagadas hay",
    "intencion": "conteo_rezagadas",
@@ -7411,7 +7399,7 @@
    ]
   },
   {
-   "id": "C735",
+   "id": "C734",
    "grupo": "revisores",
    "pregunta": "cuantas metas rezagdas ay",
    "intencion": "conteo_rezagadas",
@@ -7424,7 +7412,7 @@
    ]
   },
   {
-   "id": "C736",
+   "id": "C735",
    "grupo": "revisores",
    "pregunta": "cuantas rezagadas hay",
    "intencion": "conteo_rezagadas",
@@ -7437,7 +7425,7 @@
    ]
   },
   {
-   "id": "C737",
+   "id": "C736",
    "grupo": "revisores",
    "pregunta": "cuántas metas hay rezagadas",
    "intencion": "conteo_rezagadas",
@@ -7450,7 +7438,7 @@
    ]
   },
   {
-   "id": "C738",
+   "id": "C737",
    "grupo": "revisores",
    "pregunta": "número de metas rezagadas",
    "intencion": "conteo_rezagadas",
@@ -7463,7 +7451,7 @@
    ]
   },
   {
-   "id": "C739",
+   "id": "C738",
    "grupo": "revisores",
    "pregunta": "cuantas metas cumplidas hay",
    "intencion": "conteo_cumplidas",
@@ -7476,7 +7464,7 @@
    ]
   },
   {
-   "id": "C740",
+   "id": "C739",
    "grupo": "revisores",
    "pregunta": "cuántas metas no programadas hay",
    "intencion": "conteo_no_programadas",
@@ -7489,7 +7477,7 @@
    ]
   },
   {
-   "id": "C741",
+   "id": "C740",
    "grupo": "revisores",
    "pregunta": "cuántas metas en avance hay",
    "intencion": "conteo_en_avance",
@@ -7502,7 +7490,7 @@
    ]
   },
   {
-   "id": "C742",
+   "id": "C741",
    "grupo": "revisores",
    "pregunta": "¿Dónde veo las metas rezagadas?",
    "intencion_alt": [
@@ -7515,7 +7503,7 @@
    ]
   },
   {
-   "id": "C743",
+   "id": "C742",
    "grupo": "revisores",
    "pregunta": "qué secretaría trabaja menos",
    "intencion": "lim_culpables",
@@ -7526,7 +7514,7 @@
    ]
   },
   {
-   "id": "C744",
+   "id": "C743",
    "grupo": "revisores",
    "pregunta": "cuál secretaría falló más",
    "intencion": "lim_culpables",
@@ -7537,7 +7525,7 @@
    ]
   },
   {
-   "id": "C745",
+   "id": "C744",
    "grupo": "revisores",
    "pregunta": "cuál secretaría debería mejorar",
    "intencion": "lim_culpables",
@@ -7548,7 +7536,7 @@
    ]
   },
   {
-   "id": "C746",
+   "id": "C745",
    "grupo": "revisores",
    "pregunta": "qué secretaría es ineficiente",
    "intencion": "lim_culpables",
@@ -7559,7 +7547,7 @@
    ]
   },
   {
-   "id": "C747",
+   "id": "C746",
    "grupo": "revisores",
    "pregunta": "quién fracasó en el plan",
    "intencion": "lim_culpables",
@@ -7570,7 +7558,7 @@
    ]
   },
   {
-   "id": "C748",
+   "id": "C747",
    "grupo": "revisores",
    "pregunta": "qué secretaría merece una sanción",
    "intencion": "lim_culpables",
@@ -7581,14 +7569,14 @@
    ]
   },
   {
-   "id": "C749",
+   "id": "C748",
    "grupo": "revisores",
    "pregunta": "aplica filtro Gobierno",
    "intencion": "ver_metas_estado",
    "hash": "#/metas?sec=secretaria-gobierno"
   },
   {
-   "id": "C750",
+   "id": "C749",
    "grupo": "revisores",
    "pregunta": "cuál es la meta con 0%",
    "datos": {
@@ -7612,7 +7600,7 @@
    ]
   },
   {
-   "id": "C751",
+   "id": "C750",
    "grupo": "revisores",
    "pregunta": "cuáles son las metas con 0 %",
    "datos": {
@@ -7627,7 +7615,7 @@
    ]
   },
   {
-   "id": "C752",
+   "id": "C751",
    "grupo": "revisores",
    "pregunta": "qué meta es la más atrasada",
    "intencion": "meta_extremo",
@@ -7639,7 +7627,7 @@
    ]
   },
   {
-   "id": "C753",
+   "id": "C752",
    "grupo": "revisores",
    "pregunta": "cuál es el eje más rezagado",
    "intencion": "menor_eje",
@@ -7652,7 +7640,7 @@
    ]
   },
   {
-   "id": "C754",
+   "id": "C753",
    "grupo": "revisores",
    "pregunta": "cuál secretaría va peor",
    "intencion": "menor_sec",
@@ -7664,7 +7652,7 @@
    ]
   },
   {
-   "id": "C755",
+   "id": "C754",
    "grupo": "revisores",
    "pregunta": "cuál es la meta",
    "tipo": "aclaracion",
@@ -7675,21 +7663,21 @@
    ]
   },
   {
-   "id": "C756",
+   "id": "C755",
    "grupo": "revisores",
    "pregunta": "hay datos de 2024",
    "intencion": "lim_historico",
    "tipo": "limite"
   },
   {
-   "id": "C757",
+   "id": "C756",
    "grupo": "revisores",
    "pregunta": "tienen datos de 2023?",
    "intencion": "lim_historico",
    "tipo": "limite"
   },
   {
-   "id": "C758",
+   "id": "C757",
    "grupo": "revisores",
    "pregunta": "qué pasa si una secretaría no reporta",
    "intencion": "sin_reporte_secretaria",

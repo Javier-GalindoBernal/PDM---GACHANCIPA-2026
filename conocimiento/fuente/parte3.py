@@ -141,15 +141,15 @@ I("accion_limpiar", C, "Limpia los filtros|quita todos los filtros|borra los fil
 
 # ====================================================== LÍMITES
 C = "limites"
-CONS = "Si necesitas ese dato, consúltalo con la secretaría responsable o con Planeación Territorial y Servicios Públicos."
+CONS = "Si necesitas ese dato, consúltalo con la secretaría responsable o con Planeación y Servicios Públicos."
 I("lim_presupuesto", C, "¿Cuánto presupuesto tiene la secretaría?|cuánto se ha invertido en vivienda|cuánto dinero se gastó|presupuesto asignado a cada meta|recursos ejecutados|cuál es el presupuesto del plan|cuánto cuesta esta meta|ejecución presupuestal|cuánta plata hay|cuánto se pagó en la meta 14",
-  "El portal no contiene información presupuestal ni financiera: solo mide el avance físico de las metas frente a lo programado. Para presupuesto o ejecución de recursos, consulta a la Secretaría de Hacienda o a Planeación Territorial y Servicios Públicos.",
+  "El portal no contiene información presupuestal ni financiera: solo mide el avance físico de las metas frente a lo programado. Para presupuesto o ejecución de recursos, consulta a la Secretaría de Hacienda o a Planeación y Servicios Públicos.",
   "", "ind_inst,que_es_indicador")
 I("lim_contratos", C, "¿Qué contratos tiene esta meta?|quién es el contratista|cuántos contratos se firmaron|valor del contrato|qué proyecto de inversión financia la meta|cuál es el BPIN|qué contratistas ejecutan las metas",
   "El portal no incluye contratos, contratistas ni proyectos de inversión; solo el avance de cada meta frente a lo programado. Esa información la tiene la secretaría responsable de la meta; también puedes consultar la contratación pública oficial.",
   "", "meta_detalle,que_es_indicador")
 I("lim_personas", C, "¿Quién es el secretario de Gobierno?|cómo se llama el alcalde|quién es el responsable de la meta 14|nombre del funcionario a cargo|teléfono de la secretaría|correo de Planeación|quién es el jefe de Hacienda|quién maneja esta meta",
-  "No publico nombres de funcionarios ni datos de contacto: el portal muestra la secretaría responsable de cada meta. Para contactos, consulta la sede electrónica de la Alcaldía o a Planeación Territorial y Servicios Públicos.",
+  "No publico nombres de funcionarios ni datos de contacto: el portal muestra la secretaría responsable de cada meta. Para contactos, consulta la sede electrónica de la Alcaldía o a Planeación y Servicios Públicos.",
   "", "sede_electronica,ficha_sec")
 I("lim_causas", C, "¿Por qué está rezagada la meta?|cuál es la causa del atraso|qué pasó con la meta que no avanza|por qué no se ha cumplido|a qué se debe el rezago|qué problema tiene la meta 90|por qué la secretaría va lenta|por qué Educación tiene metas rezagadas|qué hizo que la meta quedara en rojo",
   "El portal muestra cuánto se ha avanzado, no las causas. Las razones de un rezago (cronograma, contratación, factores externos) las conoce la secretaría responsable; te sugiero consultarla o pedir los soportes a Planeación. Esto es para acompañar, no para señalar a nadie.",
@@ -167,7 +167,7 @@ I("lim_otros_municipios", C, "¿Cómo va el PDM de otro municipio?|compara con C
   "El portal solo contiene el seguimiento al PDM de Gachancipá, así que no puedo compararlo con otros municipios.",
   "", "ind_inst,resumen_general")
 I("lim_historico", C, "¿Cuál era el indicador en agosto?|datos del corte anterior|cómo estaba en junio|evolución mensual|histórico de cortes|indicador de marzo|serie mensual del avance|cómo estaba el mes pasado",
-  "El portal muestra un solo corte ({{corte.texto}}) y la comparación entre las vigencias {{ant}} y {{vig}}; no guarda una serie mensual. Para cortes anteriores, consulta a Planeación Territorial y Servicios Públicos.",
+  "El portal muestra un solo corte ({{corte.texto}}) y la comparación entre las vigencias {{ant}} y {{vig}}; no guarda una serie mensual. Para cortes anteriores, consulta a Planeación y Servicios Públicos.",
   "", "cambio_anios,corte_datos")
 I("lim_trimestre", C, "¿Cuánto avanzó en el primer trimestre?|avance del T1 2026|solo el segundo trimestre|desglose por trimestres|avance de cada trimestre|cuánto fue el avance del T2",
   "El portal acumula hasta el corte y no desglosa el avance trimestre a trimestre. Para ese detalle, consulta los reportes de la secretaría o a Planeación.",
@@ -191,7 +191,7 @@ I("lim_calidad_impacto", C, "¿Las metas cumplidas tienen calidad?|el cumplimien
   "El indicador mide cumplimiento frente a lo programado (avance de producto), no la calidad, el impacto ni la satisfacción ciudadana. Para evaluar resultados e impacto se requieren otros instrumentos de evaluación.",
   "", "que_es_indicador,que_es_meta_producto")
 I("lim_normativa", C, "¿Qué dice la ley sobre el plan de desarrollo?|qué artículo ordena el seguimiento|es obligatorio hacer seguimiento|ley 152|cuál es el fundamento legal del plan|qué norma aprobó el plan|qué acuerdo adoptó el PDM",
-  "El portal no es una fuente normativa. Para el fundamento legal del PDM (el Acuerdo que lo adopta y las normas de planeación), consulta a Planeación Territorial y Servicios Públicos o el Concejo Municipal.",
+  "El portal no es una fuente normativa. Para el fundamento legal del PDM (el Acuerdo que lo adopta y las normas de planeación), consulta a Planeación y Servicios Públicos o el Concejo Municipal.",
   "", "que_es_pdm,que_es_dnp")
 I("lim_secretaria_inexistente", C, "¿Cuál es el indicador de la Secretaría de Salud?|cómo va la secretaría de Turismo|avance de la secretaría de Movilidad|cuántas metas tiene la secretaría de Cultura y Turismo|indicador de la oficina jurídica|cómo va la personería|cómo va la Secretaría de Tránsito",
   H="sec_inexistente")
@@ -199,7 +199,7 @@ I("lim_secretaria_inexistente", C, "¿Cuál es el indicador de la Secretaría de
 I("lim_eje_inexistente", C, "¿Cómo va el eje 15?|indicador del eje 12|qué metas tiene el eje 20|dame el eje 0|muéstrame el eje 11|cuál es el avance del eje 13",
   H="eje_inexistente")
 I("lim_demografia", C, "¿Cuántos habitantes tiene Gachancipá?|cuál es la población del municipio|cuántas personas viven en Gachancipá|cuál es el nivel de pobreza|qué tasa de desempleo hay|cuál es el PIB del municipio|datos del censo",
-  "El portal no contiene indicadores sociodemográficos ni económicos del municipio (población, pobreza, empleo): solo el seguimiento a las metas del Plan. Para esos datos, consulta el DANE o a Planeación Territorial y Servicios Públicos.",
+  "El portal no contiene indicadores sociodemográficos ni económicos del municipio (población, pobreza, empleo): solo el seguimiento a las metas del Plan. Para esos datos, consulta el DANE o a Planeación y Servicios Públicos.",
   "", "ind_inst,que_es_portal")
 
 # --- agregado tras la revisión: qué pasa si una secretaría no reporta

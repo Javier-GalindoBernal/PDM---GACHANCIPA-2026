@@ -46,8 +46,6 @@
     "sop"
    ],
    "secretaria-planeacion-servicios-publicos": [
-    "planeación territorial y servicios públicos",
-    "planeación territorial",
     "planeación y servicios públicos",
     "secretaría de planeación",
     "planeación",
@@ -3455,7 +3453,7 @@
     "quién es Javier Galindo",
     "quién está detrás del seguimiento"
    ],
-   "respuesta": "El portal fue elaborado por el profesional Javier Galindo Bernal, Administrador Público y Especialista en Big Data y Analítica de Datos, en la Secretaría de Planeación Territorial y Servicios Públicos de Gachancipá, Cundinamarca (2026). La identidad visual se basa en el sistema GOV.CO.",
+   "respuesta": "El portal fue elaborado por el profesional Javier Galindo Bernal, Administrador Público y Especialista en Big Data y Analítica de Datos, en la Secretaría de Planeación y Servicios Públicos de Gachancipá, Cundinamarca (2026). La identidad visual se basa en el sistema GOV.CO.",
    "enlaces": [
     {
      "texto": "Metodología y fuentes",
@@ -3510,7 +3508,7 @@
     "cómo llega el avance de cada secretaría a Planeación",
     "qué hacen las secretarías para reportar"
    ],
-   "respuesta": "Cada secretaría reporta el avance de sus metas en su archivo de seguimiento, con corte a la fecha acordada. Planeación Territorial y Servicios Públicos consolida, valida contra la fuente y genera las cifras oficiales que muestra el portal.",
+   "respuesta": "Cada secretaría reporta el avance de sus metas en su archivo de seguimiento, con corte a la fecha acordada. Planeación y Servicios Públicos consolida, valida contra la fuente y genera las cifras oficiales que muestra el portal.",
    "enlaces": [
     {
      "texto": "Metodología y fuentes",
@@ -5059,7 +5057,7 @@
     "cuánto cuesta esta meta",
     "ejecución presupuestal"
    ],
-   "respuesta": "El portal no contiene información presupuestal ni financiera: solo mide el avance físico de las metas frente a lo programado. Para presupuesto o ejecución de recursos, consulta a la Secretaría de Hacienda o a Planeación Territorial y Servicios Públicos.",
+   "respuesta": "El portal no contiene información presupuestal ni financiera: solo mide el avance físico de las metas frente a lo programado. Para presupuesto o ejecución de recursos, consulta a la Secretaría de Hacienda o a Planeación y Servicios Públicos.",
    "enlaces": [],
    "sugerencias": [
     "ind_inst",
@@ -5106,7 +5104,7 @@
     "quién es el jefe de Hacienda",
     "quién maneja esta meta"
    ],
-   "respuesta": "No publico nombres de funcionarios ni datos de contacto: el portal muestra la secretaría responsable de cada meta. Para contactos, consulta la sede electrónica de la Alcaldía o a Planeación Territorial y Servicios Públicos.",
+   "respuesta": "No publico nombres de funcionarios ni datos de contacto: el portal muestra la secretaría responsable de cada meta. Para contactos, consulta la sede electrónica de la Alcaldía o a Planeación y Servicios Públicos.",
    "enlaces": [],
    "sugerencias": [
     "sede_electronica",
@@ -5254,7 +5252,7 @@
     "serie mensual del avance",
     "cómo estaba el mes pasado"
    ],
-   "respuesta": "El portal muestra un solo corte ({{corte.texto}}) y la comparación entre las vigencias {{ant}} y {{vig}}; no guarda una serie mensual. Para cortes anteriores, consulta a Planeación Territorial y Servicios Públicos.",
+   "respuesta": "El portal muestra un solo corte ({{corte.texto}}) y la comparación entre las vigencias {{ant}} y {{vig}}; no guarda una serie mensual. Para cortes anteriores, consulta a Planeación y Servicios Públicos.",
    "enlaces": [],
    "sugerencias": [
     "cambio_anios",
@@ -5440,7 +5438,7 @@
     "qué norma aprobó el plan",
     "qué acuerdo adoptó el PDM"
    ],
-   "respuesta": "El portal no es una fuente normativa. Para el fundamento legal del PDM (el Acuerdo que lo adopta y las normas de planeación), consulta a Planeación Territorial y Servicios Públicos o el Concejo Municipal.",
+   "respuesta": "El portal no es una fuente normativa. Para el fundamento legal del PDM (el Acuerdo que lo adopta y las normas de planeación), consulta a Planeación y Servicios Públicos o el Concejo Municipal.",
    "enlaces": [],
    "sugerencias": [
     "que_es_pdm",
@@ -5502,7 +5500,7 @@
     "cuál es el PIB del municipio",
     "datos del censo"
    ],
-   "respuesta": "El portal no contiene indicadores sociodemográficos ni económicos del municipio (población, pobreza, empleo): solo el seguimiento a las metas del Plan. Para esos datos, consulta el DANE o a Planeación Territorial y Servicios Públicos.",
+   "respuesta": "El portal no contiene indicadores sociodemográficos ni económicos del municipio (población, pobreza, empleo): solo el seguimiento a las metas del Plan. Para esos datos, consulta el DANE o a Planeación y Servicios Públicos.",
    "enlaces": [],
    "sugerencias": [
     "ind_inst",

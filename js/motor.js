@@ -854,7 +854,7 @@
     };
     H.sec_inexistente = function (q) {
       var n = q.ents.desconocida || "esa dependencia";
-      return resp("No encuentro «" + n + "» entre las dependencias del seguimiento. El portal cubre " + D.secretarias.length + " secretarías: " + unir(D.secretarias.map(function (s) { return s.corto; })) + ". Para otras dependencias, consulta a Planeación Territorial y Servicios Públicos.",
+      return resp("No encuentro «" + n + "» entre las dependencias del seguimiento. El portal cubre " + D.secretarias.length + " secretarías: " + unir(D.secretarias.map(function (s) { return s.corto; })) + ". Para otras dependencias, consulta a Planeación y Servicios Públicos.",
         { tipo: "limite", datos: { existe: false, nombre: n }, enlaces: [{ texto: "Secretarías", hash: "#/secretarias" }], sugerencias: ["¿Cuáles son las secretarías?", "Ranking de secretarías"] });
     };
 

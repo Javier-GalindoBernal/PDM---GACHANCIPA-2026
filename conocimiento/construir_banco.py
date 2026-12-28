@@ -18,7 +18,7 @@ SECRETARIAS = {
     "secretaria-hacienda": ["secretaría de hacienda", "hacienda", "sec hacienda", "hacienda pública"],
     "secretaria-educacion": ["educación, cultura y deporte", "educación cultura y deporte", "educación, cultura, recreación y deporte", "educación cultura recreación y deporte", "educación y cultura", "secretaría de educación", "educación", "recreación", "ecrd", "sec educación"],
     "secretaria-obras-publicas": ["secretaría de obras públicas", "obras públicas", "obras publicas", "obras", "sop"],
-    "secretaria-planeacion-servicios-publicos": ["planeación territorial y servicios públicos", "planeación territorial", "planeación y servicios públicos", "secretaría de planeación", "planeación", "servicios públicos", "spsp", "planeacion y sp"],
+    "secretaria-planeacion-servicios-publicos": ["planeación y servicios públicos", "secretaría de planeación", "planeación", "servicios públicos", "spsp", "planeacion y sp"],
     "secretaria-desarrollo-agropecuario": ["desarrollo económico, agropecuario y ambiente", "desarrollo económico agropecuario y ambiente", "desarrollo agropecuario, económico y ambiente", "desarrollo agropecuario", "desarrollo económico", "agropecuario", "sdae", "secretaría agropecuaria"],
     "secretaria-desarrollo-social": ["secretaría de desarrollo social", "desarrollo social", "sds", "secretaría social"],
     "secretaria-desarrollo-institucional": ["secretaría de desarrollo institucional", "desarrollo institucional", "sdi"],
