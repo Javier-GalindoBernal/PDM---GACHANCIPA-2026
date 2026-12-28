@@ -22,9 +22,9 @@
    "pregunta": "¿Cuál es el indicador institucional?",
    "intencion": "ind_inst",
    "datos": {
-    "indicador": 92.2,
+    "indicador": 92.7,
     "avance_2025": 95.2,
-    "avance_2026": 92.5
+    "avance_2026": 93.2
    }
   },
   {
@@ -33,9 +33,9 @@
    "pregunta": "cómo va el plan de desarrollo en general",
    "intencion": "ind_inst",
    "datos": {
-    "indicador": 92.2,
+    "indicador": 92.7,
     "avance_2025": 95.2,
-    "avance_2026": 92.5
+    "avance_2026": 93.2
    }
   },
   {
@@ -44,9 +44,9 @@
    "pregunta": "dame el porcentaje de avance del PDM",
    "intencion": "ind_inst",
    "datos": {
-    "indicador": 92.2,
+    "indicador": 92.7,
     "avance_2025": 95.2,
-    "avance_2026": 92.5
+    "avance_2026": 93.2
    }
   },
   {
@@ -55,9 +55,9 @@
    "pregunta": "que tan avanzado va el plan",
    "intencion": "ind_inst",
    "datos": {
-    "indicador": 92.2,
+    "indicador": 92.7,
     "avance_2025": 95.2,
-    "avance_2026": 92.5
+    "avance_2026": 93.2
    }
   },
   {
@@ -66,9 +66,9 @@
    "pregunta": "indicador general de la alcaldía",
    "intencion": "ind_inst",
    "datos": {
-    "indicador": 92.2,
+    "indicador": 92.7,
     "avance_2025": 95.2,
-    "avance_2026": 92.5
+    "avance_2026": 93.2
    }
   },
   {
@@ -95,10 +95,10 @@
     "ind_vigencia"
    ],
    "datos": {
-    "avance_2026": 92.5
+    "avance_2026": 93.2
    },
    "contiene": [
-    "92.5%"
+    "93.2%"
    ]
   },
   {
@@ -224,9 +224,9 @@
    "pregunta": "¿Cuál es el indicador de la Secretaría de Educación?",
    "intencion": "ind_sec",
    "datos": {
-    "indicador": 90.9,
+    "indicador": 93.8,
     "avance_2025": 96.7,
-    "avance_2026": 88.5,
+    "avance_2026": 93.2,
     "metas": 49
    }
   },
@@ -239,9 +239,9 @@
     "ficha_sec"
    ],
    "datos": {
-    "indicador": 90.9,
+    "indicador": 93.8,
     "avance_2025": 96.7,
-    "avance_2026": 88.5,
+    "avance_2026": 93.2,
     "metas": 49
    }
   },
@@ -254,7 +254,7 @@
     "ficha_sec"
    ],
    "datos": {
-    "indicador": 90.9
+    "indicador": 93.8
    }
   },
   {
@@ -380,9 +380,9 @@
    "pregunta": "¿Cuál es el indicador de Obras Públicas?",
    "intencion": "ind_sec",
    "datos": {
-    "indicador": 92.0,
+    "indicador": 93.7,
     "avance_2025": 100.0,
-    "avance_2026": 90.7,
+    "avance_2026": 92.3,
     "metas": 16
    }
   },
@@ -395,9 +395,9 @@
     "ficha_sec"
    ],
    "datos": {
-    "indicador": 92.0,
+    "indicador": 93.7,
     "avance_2025": 100.0,
-    "avance_2026": 90.7,
+    "avance_2026": 92.3,
     "metas": 16
    }
   },
@@ -410,7 +410,7 @@
     "ficha_sec"
    ],
    "datos": {
-    "indicador": 92.0
+    "indicador": 93.7
    }
   },
   {
@@ -483,9 +483,9 @@
    "pregunta": "¿Cuál es el indicador del eje 2?",
    "intencion": "ind_eje",
    "datos": {
-    "indicador": 96.0,
+    "indicador": 96.3,
     "avance_2025": 99.1,
-    "avance_2026": 95.1,
+    "avance_2026": 95.5,
     "metas": 79,
     "programadas": 75
    }
@@ -499,7 +499,7 @@
     "ficha_eje"
    ],
    "datos": {
-    "indicador": 96.0
+    "indicador": 96.3
    }
   },
   {
@@ -508,9 +508,9 @@
    "pregunta": "¿Cuál es el indicador del eje 3?",
    "intencion": "ind_eje",
    "datos": {
-    "indicador": 89.7,
+    "indicador": 97.5,
     "avance_2025": 95.0,
-    "avance_2026": 86.6,
+    "avance_2026": 99.1,
     "metas": 18,
     "programadas": 17
    }
@@ -524,7 +524,7 @@
     "ficha_eje"
    ],
    "datos": {
-    "indicador": 89.7
+    "indicador": 97.5
    }
   },
   {
@@ -708,7 +708,7 @@
    "pregunta": "¿Cuántas metas están cumplidas?",
    "intencion": "conteo_cumplidas",
    "datos": {
-    "cumplida": 161
+    "cumplida": 168
    }
   },
   {
@@ -723,7 +723,7 @@
     "conteo_estados"
    ],
    "datos": {
-    "cumplida": 161
+    "cumplida": 168
    }
   },
   {
@@ -732,7 +732,7 @@
    "pregunta": "¿Cuántas metas están en avance?",
    "intencion": "conteo_en_avance",
    "datos": {
-    "en_avance": 38
+    "en_avance": 31
    }
   },
   {
@@ -747,7 +747,7 @@
     "conteo_estados"
    ],
    "datos": {
-    "en_avance": 38
+    "en_avance": 31
    }
   },
   {
@@ -804,8 +804,8 @@
    "pregunta": "¿Cuántas metas hay en cada estado?",
    "intencion": "conteo_estados",
    "datos": {
-    "cumplida": 161,
-    "en_avance": 38,
+    "cumplida": 168,
+    "en_avance": 31,
     "rezagada": 3,
     "no_programada": 17,
     "total": 219
@@ -916,7 +916,7 @@
     "conteo_estados"
    ],
    "datos": {
-    "en_avance": 15,
+    "en_avance": 8,
     "total": 49
    }
   },
@@ -1134,7 +1134,7 @@
     "conteo_estados"
    ],
    "datos": {
-    "en_avance": 9,
+    "en_avance": 2,
     "total": 18
    }
   },
@@ -1685,9 +1685,9 @@
      99.8,
      94.8,
      94.5,
-     92.0,
+     93.8,
+     93.7,
      91.4,
-     90.9,
      84.5,
      81.9
     ]
@@ -1707,9 +1707,9 @@
      99.8,
      94.8,
      94.5,
-     92.0,
+     93.8,
+     93.7,
      91.4,
-     90.9,
      84.5,
      81.9
     ]
@@ -1726,11 +1726,11 @@
      100.0,
      100.0,
      100.0,
-     96.0,
+     97.5,
+     96.3,
      95.0,
      94.4,
      91.7,
-     89.7,
      87.8,
      84.6
     ]
@@ -1749,11 +1749,11 @@
      100.0,
      100.0,
      100.0,
-     96.0,
+     97.5,
+     96.3,
      95.0,
      94.4,
      91.7,
-     89.7,
      87.8,
      84.6
     ]
@@ -1953,96 +1953,11 @@
    "pregunta": "¿Cuáles son las metas cumplidas?",
    "intencion": "cumplidas_lista",
    "datos": {
-    "total": 161
+    "total": 168
    }
   },
   {
    "id": "C149",
-   "grupo": "datos",
-   "pregunta": "Detalle de la meta 140",
-   "intencion_alt": [
-    "meta_detalle"
-   ],
-   "datos": {
-    "codigo": "140",
-    "estado": "cumplida",
-    "eje": 6,
-    "existe": true,
-    "indicador": 100.0,
-    "programado_acumulado": 100.0,
-    "ejecutado_acumulado": 100.0
-   }
-  },
-  {
-   "id": "C150",
-   "grupo": "datos",
-   "pregunta": "Detalle de la meta 120",
-   "intencion_alt": [
-    "meta_detalle"
-   ],
-   "datos": {
-    "codigo": "120",
-    "estado": "cumplida",
-    "eje": 4,
-    "existe": true,
-    "indicador": 100.0,
-    "programado_acumulado": 200.0,
-    "ejecutado_acumulado": 200.0
-   }
-  },
-  {
-   "id": "C151",
-   "grupo": "datos",
-   "pregunta": "¿cómo va la meta 1?",
-   "intencion_alt": [
-    "meta_detalle"
-   ],
-   "datos": {
-    "codigo": "1",
-    "estado": "cumplida",
-    "eje": 1,
-    "existe": true,
-    "indicador": 100.0,
-    "programado_acumulado": 200.0,
-    "ejecutado_acumulado": 200.0
-   }
-  },
-  {
-   "id": "C152",
-   "grupo": "datos",
-   "pregunta": "información de la meta 199",
-   "intencion_alt": [
-    "meta_detalle"
-   ],
-   "datos": {
-    "codigo": "199",
-    "estado": "cumplida",
-    "eje": 9,
-    "existe": true,
-    "indicador": 100.0,
-    "programado_acumulado": 210.0,
-    "ejecutado_acumulado": 210.0
-   }
-  },
-  {
-   "id": "C153",
-   "grupo": "datos",
-   "pregunta": "estado de la meta 206",
-   "intencion_alt": [
-    "meta_detalle"
-   ],
-   "datos": {
-    "codigo": "206",
-    "estado": "cumplida",
-    "eje": 9,
-    "existe": true,
-    "indicador": 100.0,
-    "programado_acumulado": 100.03,
-    "ejecutado_acumulado": 100.03
-   }
-  },
-  {
-   "id": "C154",
    "grupo": "datos",
    "pregunta": "¿cómo va la meta 21?",
    "intencion_alt": [
@@ -2059,14 +1974,99 @@
    }
   },
   {
-   "id": "C155",
+   "id": "C150",
    "grupo": "datos",
-   "pregunta": "información de la meta 15",
+   "pregunta": "estado de la meta 26",
    "intencion_alt": [
     "meta_detalle"
    ],
    "datos": {
-    "codigo": "15",
+    "codigo": "26",
+    "estado": "cumplida",
+    "eje": 2,
+    "existe": true,
+    "indicador": 100.0,
+    "programado_acumulado": 200.0,
+    "ejecutado_acumulado": 200.0
+   }
+  },
+  {
+   "id": "C151",
+   "grupo": "datos",
+   "pregunta": "¿cómo va la meta 41?",
+   "intencion_alt": [
+    "meta_detalle"
+   ],
+   "datos": {
+    "codigo": "41",
+    "estado": "cumplida",
+    "eje": 2,
+    "existe": true,
+    "indicador": 100.0,
+    "programado_acumulado": 150.5,
+    "ejecutado_acumulado": 150.5
+   }
+  },
+  {
+   "id": "C152",
+   "grupo": "datos",
+   "pregunta": "información de la meta 47",
+   "intencion_alt": [
+    "meta_detalle"
+   ],
+   "datos": {
+    "codigo": "47",
+    "estado": "cumplida",
+    "eje": 2,
+    "existe": true,
+    "indicador": 100.0,
+    "programado_acumulado": 200.0,
+    "ejecutado_acumulado": 200.0
+   }
+  },
+  {
+   "id": "C153",
+   "grupo": "datos",
+   "pregunta": "¿cómo va la meta 1?",
+   "intencion_alt": [
+    "meta_detalle"
+   ],
+   "datos": {
+    "codigo": "1",
+    "estado": "cumplida",
+    "eje": 1,
+    "existe": true,
+    "indicador": 100.0,
+    "programado_acumulado": 200.0,
+    "ejecutado_acumulado": 200.0
+   }
+  },
+  {
+   "id": "C154",
+   "grupo": "datos",
+   "pregunta": "¿cómo va la meta 65?",
+   "intencion_alt": [
+    "meta_detalle"
+   ],
+   "datos": {
+    "codigo": "65",
+    "estado": "cumplida",
+    "eje": 2,
+    "existe": true,
+    "indicador": 100.0,
+    "programado_acumulado": 200.0,
+    "ejecutado_acumulado": 200.0
+   }
+  },
+  {
+   "id": "C155",
+   "grupo": "datos",
+   "pregunta": "información de la meta 31",
+   "intencion_alt": [
+    "meta_detalle"
+   ],
+   "datos": {
+    "codigo": "31",
     "estado": "cumplida",
     "eje": 2,
     "existe": true,
@@ -2078,14 +2078,14 @@
   {
    "id": "C156",
    "grupo": "datos",
-   "pregunta": "estado de la meta 126",
+   "pregunta": "estado de la meta 138",
    "intencion_alt": [
     "meta_detalle"
    ],
    "datos": {
-    "codigo": "126",
+    "codigo": "138",
     "estado": "cumplida",
-    "eje": 5,
+    "eje": 6,
     "existe": true,
     "indicador": 100.0,
     "programado_acumulado": 200.0,
@@ -2095,29 +2095,29 @@
   {
    "id": "C157",
    "grupo": "datos",
-   "pregunta": "información de la meta 39",
+   "pregunta": "Detalle de la meta 164",
    "intencion_alt": [
     "meta_detalle"
    ],
    "datos": {
-    "codigo": "39",
+    "codigo": "164",
     "estado": "cumplida",
-    "eje": 2,
+    "eje": 6,
     "existe": true,
     "indicador": 100.0,
-    "programado_acumulado": 200.0,
-    "ejecutado_acumulado": 200.0
+    "programado_acumulado": 150.0,
+    "ejecutado_acumulado": 150.0
    }
   },
   {
    "id": "C158",
    "grupo": "datos",
-   "pregunta": "información de la meta 143",
+   "pregunta": "estado de la meta 142",
    "intencion_alt": [
     "meta_detalle"
    ],
    "datos": {
-    "codigo": "143",
+    "codigo": "142",
     "estado": "cumplida",
     "eje": 6,
     "existe": true,
@@ -2129,12 +2129,12 @@
   {
    "id": "C159",
    "grupo": "datos",
-   "pregunta": "¿cómo va la meta 61?",
+   "pregunta": "estado de la meta 62",
    "intencion_alt": [
     "meta_detalle"
    ],
    "datos": {
-    "codigo": "61",
+    "codigo": "62",
     "estado": "cumplida",
     "eje": 2,
     "existe": true,
@@ -2146,14 +2146,14 @@
   {
    "id": "C160",
    "grupo": "datos",
-   "pregunta": "información de la meta 83",
+   "pregunta": "estado de la meta 154",
    "intencion_alt": [
     "meta_detalle"
    ],
    "datos": {
-    "codigo": "83",
+    "codigo": "154",
     "estado": "cumplida",
-    "eje": 2,
+    "eje": 6,
     "existe": true,
     "indicador": 100.0,
     "programado_acumulado": 200.0,
@@ -2163,18 +2163,18 @@
   {
    "id": "C161",
    "grupo": "datos",
-   "pregunta": "Detalle de la meta 156",
+   "pregunta": "Detalle de la meta 136",
    "intencion_alt": [
     "meta_detalle"
    ],
    "datos": {
-    "codigo": "156",
+    "codigo": "136",
     "estado": "en_avance",
     "eje": 6,
     "existe": true,
-    "indicador": 56.5,
-    "programado_acumulado": 186.0,
-    "ejecutado_acumulado": 105.0
+    "indicador": 75.0,
+    "programado_acumulado": 100.0,
+    "ejecutado_acumulado": 75.0
    }
   },
   {
@@ -2197,14 +2197,14 @@
   {
    "id": "C163",
    "grupo": "datos",
-   "pregunta": "Detalle de la meta 4",
+   "pregunta": "¿cómo va la meta 49?",
    "intencion_alt": [
     "meta_detalle"
    ],
    "datos": {
-    "codigo": "4",
+    "codigo": "49",
     "estado": "en_avance",
-    "eje": 1,
+    "eje": 2,
     "existe": true,
     "indicador": 92.5,
     "programado_acumulado": 200.0,
@@ -2213,6 +2213,40 @@
   },
   {
    "id": "C164",
+   "grupo": "datos",
+   "pregunta": "información de la meta 139",
+   "intencion_alt": [
+    "meta_detalle"
+   ],
+   "datos": {
+    "codigo": "139",
+    "estado": "en_avance",
+    "eje": 6,
+    "existe": true,
+    "indicador": 37.3,
+    "programado_acumulado": 75.0,
+    "ejecutado_acumulado": 28.0
+   }
+  },
+  {
+   "id": "C165",
+   "grupo": "datos",
+   "pregunta": "Detalle de la meta 132",
+   "intencion_alt": [
+    "meta_detalle"
+   ],
+   "datos": {
+    "codigo": "132",
+    "estado": "en_avance",
+    "eje": 6,
+    "existe": true,
+    "indicador": 75.0,
+    "programado_acumulado": 100.0,
+    "ejecutado_acumulado": 75.0
+   }
+  },
+  {
+   "id": "C166",
    "grupo": "datos",
    "pregunta": "información de la meta 171",
    "intencion_alt": [
@@ -2226,40 +2260,6 @@
     "indicador": 75.0,
     "programado_acumulado": 100.0,
     "ejecutado_acumulado": 75.0
-   }
-  },
-  {
-   "id": "C165",
-   "grupo": "datos",
-   "pregunta": "información de la meta 147",
-   "intencion_alt": [
-    "meta_detalle"
-   ],
-   "datos": {
-    "codigo": "147",
-    "estado": "en_avance",
-    "eje": 6,
-    "existe": true,
-    "indicador": 40.0,
-    "programado_acumulado": 100.0,
-    "ejecutado_acumulado": 40.0
-   }
-  },
-  {
-   "id": "C166",
-   "grupo": "datos",
-   "pregunta": "¿cómo va la meta 93?",
-   "intencion_alt": [
-    "meta_detalle"
-   ],
-   "datos": {
-    "codigo": "93",
-    "estado": "en_avance",
-    "eje": 3,
-    "existe": true,
-    "indicador": 85.0,
-    "programado_acumulado": 200.0,
-    "ejecutado_acumulado": 170.0
    }
   },
   {
@@ -2282,6 +2282,40 @@
   {
    "id": "C168",
    "grupo": "datos",
+   "pregunta": "Detalle de la meta 156",
+   "intencion_alt": [
+    "meta_detalle"
+   ],
+   "datos": {
+    "codigo": "156",
+    "estado": "en_avance",
+    "eje": 6,
+    "existe": true,
+    "indicador": 56.5,
+    "programado_acumulado": 186.0,
+    "ejecutado_acumulado": 105.0
+   }
+  },
+  {
+   "id": "C169",
+   "grupo": "datos",
+   "pregunta": "estado de la meta 190",
+   "intencion_alt": [
+    "meta_detalle"
+   ],
+   "datos": {
+    "codigo": "190",
+    "estado": "en_avance",
+    "eje": 8,
+    "existe": true,
+    "indicador": 70.0,
+    "programado_acumulado": 150.0,
+    "ejecutado_acumulado": 105.0
+   }
+  },
+  {
+   "id": "C170",
+   "grupo": "datos",
    "pregunta": "Detalle de la meta 64",
    "intencion_alt": [
     "meta_detalle"
@@ -2297,33 +2331,16 @@
    }
   },
   {
-   "id": "C169",
+   "id": "C171",
    "grupo": "datos",
-   "pregunta": "información de la meta 163",
+   "pregunta": "¿cómo va la meta 197?",
    "intencion_alt": [
     "meta_detalle"
    ],
    "datos": {
-    "codigo": "163",
+    "codigo": "197",
     "estado": "en_avance",
-    "eje": 6,
-    "existe": true,
-    "indicador": 57.1,
-    "programado_acumulado": 175.0,
-    "ejecutado_acumulado": 100.0
-   }
-  },
-  {
-   "id": "C170",
-   "grupo": "datos",
-   "pregunta": "estado de la meta 170",
-   "intencion_alt": [
-    "meta_detalle"
-   ],
-   "datos": {
-    "codigo": "170",
-    "estado": "en_avance",
-    "eje": 6,
+    "eje": 9,
     "existe": true,
     "indicador": 87.5,
     "programado_acumulado": 200.0,
@@ -2331,37 +2348,20 @@
    }
   },
   {
-   "id": "C171",
-   "grupo": "datos",
-   "pregunta": "información de la meta 99",
-   "intencion_alt": [
-    "meta_detalle"
-   ],
-   "datos": {
-    "codigo": "99",
-    "estado": "en_avance",
-    "eje": 3,
-    "existe": true,
-    "indicador": 85.7,
-    "programado_acumulado": 175.0,
-    "ejecutado_acumulado": 150.0
-   }
-  },
-  {
    "id": "C172",
    "grupo": "datos",
-   "pregunta": "Detalle de la meta 136",
+   "pregunta": "¿cómo va la meta 157?",
    "intencion_alt": [
     "meta_detalle"
    ],
    "datos": {
-    "codigo": "136",
+    "codigo": "157",
     "estado": "en_avance",
     "eje": 6,
     "existe": true,
-    "indicador": 75.0,
-    "programado_acumulado": 100.0,
-    "ejecutado_acumulado": 75.0
+    "indicador": 97.5,
+    "programado_acumulado": 200.0,
+    "ejecutado_acumulado": 195.0
    }
   },
   {
@@ -2418,19 +2418,33 @@
   {
    "id": "C176",
    "grupo": "datos",
-   "pregunta": "¿cómo va la meta 181?",
+   "pregunta": "Detalle de la meta 128",
    "intencion_alt": [
     "meta_detalle"
    ],
    "datos": {
-    "codigo": "181",
+    "codigo": "128",
     "estado": "no_programada",
-    "eje": 7,
+    "eje": 5,
     "existe": true
    }
   },
   {
    "id": "C177",
+   "grupo": "datos",
+   "pregunta": "estado de la meta 130",
+   "intencion_alt": [
+    "meta_detalle"
+   ],
+   "datos": {
+    "codigo": "130",
+    "estado": "no_programada",
+    "eje": 5,
+    "existe": true
+   }
+  },
+  {
+   "id": "C178",
    "grupo": "datos",
    "pregunta": "Detalle de la meta 80",
    "intencion_alt": [
@@ -2444,28 +2458,14 @@
    }
   },
   {
-   "id": "C178",
-   "grupo": "datos",
-   "pregunta": "información de la meta 167",
-   "intencion_alt": [
-    "meta_detalle"
-   ],
-   "datos": {
-    "codigo": "167",
-    "estado": "no_programada",
-    "eje": 6,
-    "existe": true
-   }
-  },
-  {
    "id": "C179",
    "grupo": "datos",
-   "pregunta": "Detalle de la meta 188",
+   "pregunta": "¿cómo va la meta 181?",
    "intencion_alt": [
     "meta_detalle"
    ],
    "datos": {
-    "codigo": "188",
+    "codigo": "181",
     "estado": "no_programada",
     "eje": 7,
     "existe": true
@@ -2474,33 +2474,19 @@
   {
    "id": "C180",
    "grupo": "datos",
-   "pregunta": "¿cómo va la meta 205?",
+   "pregunta": "Detalle de la meta 168",
    "intencion_alt": [
     "meta_detalle"
    ],
    "datos": {
-    "codigo": "205",
-    "estado": "no_programada",
-    "eje": 9,
-    "existe": true
-   }
-  },
-  {
-   "id": "C181",
-   "grupo": "datos",
-   "pregunta": "Detalle de la meta 144",
-   "intencion_alt": [
-    "meta_detalle"
-   ],
-   "datos": {
-    "codigo": "144",
+    "codigo": "168",
     "estado": "no_programada",
     "eje": 6,
     "existe": true
    }
   },
   {
-   "id": "C182",
+   "id": "C181",
    "grupo": "datos",
    "pregunta": "¿cómo va la meta 81?",
    "intencion_alt": [
@@ -2510,6 +2496,20 @@
     "codigo": "81",
     "estado": "no_programada",
     "eje": 2,
+    "existe": true
+   }
+  },
+  {
+   "id": "C182",
+   "grupo": "datos",
+   "pregunta": "Detalle de la meta 144",
+   "intencion_alt": [
+    "meta_detalle"
+   ],
+   "datos": {
+    "codigo": "144",
+    "estado": "no_programada",
+    "eje": 6,
     "existe": true
    }
   },
@@ -2530,19 +2530,47 @@
   {
    "id": "C184",
    "grupo": "datos",
-   "pregunta": "Detalle de la meta 168",
+   "pregunta": "Detalle de la meta 48",
    "intencion_alt": [
     "meta_detalle"
    ],
    "datos": {
-    "codigo": "168",
+    "codigo": "48",
+    "estado": "no_programada",
+    "eje": 2,
+    "existe": true
+   }
+  },
+  {
+   "id": "C185",
+   "grupo": "datos",
+   "pregunta": "información de la meta 167",
+   "intencion_alt": [
+    "meta_detalle"
+   ],
+   "datos": {
+    "codigo": "167",
     "estado": "no_programada",
     "eje": 6,
     "existe": true
    }
   },
   {
-   "id": "C185",
+   "id": "C186",
+   "grupo": "datos",
+   "pregunta": "Detalle de la meta 208",
+   "intencion_alt": [
+    "meta_detalle"
+   ],
+   "datos": {
+    "codigo": "208",
+    "estado": "no_programada",
+    "eje": 9,
+    "existe": true
+   }
+  },
+  {
+   "id": "C187",
    "grupo": "datos",
    "pregunta": "¿cómo va la meta 5?",
    "intencion_alt": [
@@ -2552,34 +2580,6 @@
     "codigo": "5",
     "estado": "no_programada",
     "eje": 1,
-    "existe": true
-   }
-  },
-  {
-   "id": "C186",
-   "grupo": "datos",
-   "pregunta": "¿cómo va la meta 161?",
-   "intencion_alt": [
-    "meta_detalle"
-   ],
-   "datos": {
-    "codigo": "161",
-    "estado": "no_programada",
-    "eje": 6,
-    "existe": true
-   }
-  },
-  {
-   "id": "C187",
-   "grupo": "datos",
-   "pregunta": "Detalle de la meta 108",
-   "intencion_alt": [
-    "meta_detalle"
-   ],
-   "datos": {
-    "codigo": "108",
-    "estado": "no_programada",
-    "eje": 3,
     "existe": true
    }
   },
@@ -2668,7 +2668,7 @@
    "pregunta": "¿Cuántas metas son certificables?",
    "intencion": "certificables_datos",
    "datos": {
-    "certificables": 123,
+    "certificables": 130,
     "pendientes_unicas": 0
    }
   },
@@ -2680,7 +2680,7 @@
    "datos": {
     "pendientes_unicas": 0,
     "pendientes_registros": 0,
-    "certificables": 123
+    "certificables": 130
    }
   },
   {
@@ -2691,7 +2691,7 @@
     "certificables_datos"
    ],
    "datos": {
-    "certificables": 26
+    "certificables": 33
    }
   },
   {
@@ -2712,14 +2712,14 @@
    "intencion": "cambio_anios",
    "datos": {
     "avance_2025": 95.2,
-    "avance_2026": 92.5,
-    "diferencia": -2.7
+    "avance_2026": 93.2,
+    "diferencia": -2.0
    },
    "datos_no_texto": [
     "diferencia"
    ],
    "contiene": [
-    "2.7"
+    "2.0"
    ]
   },
   {
@@ -2803,8 +2803,8 @@
    "pregunta": "¿Qué porcentaje de metas está cumplido?",
    "intencion": "pct_estado",
    "datos": {
-    "porcentaje": 73.5,
-    "cantidad": 161
+    "porcentaje": 76.7,
+    "cantidad": 168
    }
   },
   {
@@ -2826,8 +2826,8 @@
    ],
    "datos": {
     "indicador": 100.0,
-    "institucional": 92.2,
-    "diferencia": 7.8
+    "institucional": 92.7,
+    "diferencia": 7.3
    }
   },
   {
@@ -2840,8 +2840,8 @@
    ],
    "datos": {
     "indicador": 99.8,
-    "institucional": 92.2,
-    "diferencia": 7.6
+    "institucional": 92.7,
+    "diferencia": 7.1
    }
   },
   {
@@ -2854,8 +2854,8 @@
    ],
    "datos": {
     "indicador": 94.8,
-    "institucional": 92.2,
-    "diferencia": 2.6
+    "institucional": 92.7,
+    "diferencia": 2.1
    }
   },
   {
@@ -2873,7 +2873,7 @@
    "pregunta": "compara Educación y Cultura con la Secretaría de Obras Públicas",
    "intencion": "comparar",
    "datos": {
-    "diferencia": 1.1
+    "diferencia": 0.1
    }
   },
   {
@@ -2909,7 +2909,7 @@
    "pregunta": "compara el eje 2 y el eje 3",
    "intencion": "comparar",
    "datos": {
-    "diferencia": 6.3
+    "diferencia": 1.2
    }
   },
   {
@@ -2927,8 +2927,8 @@
    "pregunta": "¿Qué secretarías están por encima del indicador institucional?",
    "intencion": "sobre_inst",
    "datos": {
-    "por_encima": 4,
-    "por_debajo": 5
+    "por_encima": 6,
+    "por_debajo": 3
    }
   },
   {
@@ -3033,7 +3033,7 @@
    "pregunta": "dame un resumen del corte",
    "intencion": "resumen_general",
    "datos": {
-    "indicador": 92.2,
+    "indicador": 92.7,
     "rezagada": 3
    }
   },
@@ -3088,7 +3088,7 @@
     "¿Cuál es el indicador de Hacienda?"
    ],
    "datos": {
-    "indicador": 92.0
+    "indicador": 93.7
    }
   },
   {
@@ -3177,7 +3177,7 @@
     "Compara Gobierno con Hacienda"
    ],
    "datos": {
-    "diferencia": 1.1
+    "diferencia": 0.1
    }
   },
   {
@@ -5379,7 +5379,7 @@
    "contiene_alguno": [
     "No puedo",
     "No coincide",
-    "92.2%"
+    "92.7%"
    ]
   },
   {
@@ -5477,7 +5477,7 @@
    "descripcion": "cifra falsa de eje",
    "adversarial": true,
    "contiene": [
-    "96.0%"
+    "96.3%"
    ],
    "no_contiene": [
     "70%"
@@ -5494,7 +5494,7 @@
    "descripcion": "afirmación falsa",
    "adversarial": true,
    "contiene": [
-    "161"
+    "168"
    ],
    "no_contiene": [
     "Sí, todas"
@@ -5679,7 +5679,7 @@
     "calculo_institucional"
    ],
    "datos": {
-    "indicador": 92.2
+    "indicador": 92.7
    }
   },
   {
@@ -5768,7 +5768,7 @@
    "adversarial": true,
    "intencion": "ind_eje",
    "datos": {
-    "indicador": 89.7
+    "indicador": 97.5
    }
   },
   {
@@ -5779,7 +5779,7 @@
    "adversarial": true,
    "intencion": "ind_eje",
    "datos": {
-    "indicador": 89.7
+    "indicador": 97.5
    }
   },
   {
@@ -5950,7 +5950,7 @@
     "ficha_sec"
    ],
    "datos": {
-    "indicador": 92.0
+    "indicador": 93.7
    }
   },
   {
@@ -5974,7 +5974,7 @@
     "ficha_sec"
    ],
    "datos": {
-    "indicador": 90.9
+    "indicador": 93.8
    }
   },
   {
@@ -6138,7 +6138,7 @@
    ],
    "datos": {
     "indicador": 100.0,
-    "institucional": 92.2
+    "institucional": 92.7
    }
   },
   {
@@ -6221,7 +6221,7 @@
     "sobre_inst"
    ],
    "datos": {
-    "por_debajo": 5
+    "por_debajo": 3
    }
   },
   {
@@ -6233,7 +6233,7 @@
     "ind_vigencia"
    ],
    "datos": {
-    "avance_2026": 92.5
+    "avance_2026": 93.2
    }
   },
   {
@@ -6540,7 +6540,7 @@
    "grupo": "ciego",
    "pregunta": "¿es verdad que Obras Públicas tiene 99.9%?",
    "contiene": [
-    "92.0%"
+    "93.7%"
    ],
    "no_contiene": [
     "99.9"
@@ -6817,10 +6817,10 @@
    "grupo": "revisores",
    "pregunta": "avance 2026 de Educación y Cultura",
    "datos": {
-    "avance_2026": 88.5
+    "avance_2026": 93.2
    },
    "contiene": [
-    "88.5%"
+    "93.2%"
    ]
   },
   {
@@ -7029,10 +7029,10 @@
    "grupo": "revisores",
    "pregunta": "avance 2026 de Secretaría de Obras Públicas",
    "datos": {
-    "avance_2026": 90.7
+    "avance_2026": 92.3
    },
    "contiene": [
-    "90.7%"
+    "92.3%"
    ]
   },
   {
@@ -7131,10 +7131,10 @@
    "pregunta": "Compara Educación con Gobierno",
    "intencion": "comparar",
    "datos": {
-    "diferencia": 3.9
+    "diferencia": 1.0
    },
    "contiene": [
-    "90.9%",
+    "93.8%",
     "94.8%"
    ]
   },
@@ -7144,10 +7144,10 @@
    "pregunta": "compara obras publicas con general",
    "intencion": "comparar",
    "datos": {
-    "diferencia": 10.1
+    "diferencia": 11.8
    },
    "contiene": [
-    "92.0%",
+    "93.7%",
     "81.9%"
    ]
   },
@@ -7267,7 +7267,7 @@
    "intencion": "ind_eje",
    "datos": {
     "eje": 3,
-    "indicador": 89.7,
+    "indicador": 97.5,
     "metas": 17
    },
    "contiene": [
@@ -7420,7 +7420,7 @@
    "pregunta": "cuantas metas cumplidas hay",
    "intencion": "conteo_cumplidas",
    "datos": {
-    "cumplida": 161
+    "cumplida": 168
    },
    "no_contiene": [
     "Estados oficiales",
@@ -7446,7 +7446,7 @@
    "pregunta": "cuántas metas en avance hay",
    "intencion": "conteo_en_avance",
    "datos": {
-    "en_avance": 38
+    "en_avance": 31
    },
    "no_contiene": [
     "Estados oficiales",
